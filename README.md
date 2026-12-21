@@ -47,3 +47,7 @@ Each run writes the generated fields, the selected equation terms, the protocol 
 ## Citation
 
 Citation metadata is provided in `CITATION.cff`.
+
+## Supplementary films
+
+The three supplementary films are presented at [DEDUCE supplementary films](https://brianzhu1999.github.io/DEDUCE/). The page is deployed from `site/` by GitHub Pages.
