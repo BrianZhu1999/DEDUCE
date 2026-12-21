@@ -1,0 +1,12 @@
+{
+  "transport_and_flux": {
+    "transport": {"fields": ["u"], "equation": "u_t + v u_x = D u_xx"},
+    "flux": {"fields": ["u", "a"], "equation": "u_t + (a u)_x = D u_xx"}
+  },
+  "compressible_flow": {
+    "compressible_flow": {"fields": ["rho", "u", "v", "w", "energy"], "equations": ["mass", "x momentum", "y momentum", "z momentum", "energy"]}
+  },
+  "gravity": {
+    "gravity": {"fields": ["lapse", "dust_density"], "equations": ["Einstein field equation", "covariant conservation"]}
+  }
+}

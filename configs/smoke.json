@@ -1,0 +1,7 @@
+{
+  "seed": 20261221,
+  "transport": {"grid": {"nx": 32, "nt": 17, "t_max": 0.4}, "physics": {"speed": 1.0, "diffusivity": 0.05, "modes": [1, 2], "amplitudes": [0.55, 0.22]}},
+  "flux": {"grid": {"nx": 32, "nt": 17, "t_max": 0.4}, "physics": {"diffusivity": 0.02, "coefficient_amplitude": 0.2, "coefficient_offset": 0.8}},
+  "compressible_flow": {"grid": {"n": 8}, "physics": {}},
+  "gravity": {"grid": {"n": 32, "r_min": 2.2, "r_max": 12.0}, "physics": {"mass": 1.0, "cosmological_constant": 0.02, "dust_density": 1.0}}
+}

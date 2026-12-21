@@ -1,0 +1,5 @@
+{
+  "seed": 20261221,
+  "grid": {"n": 256, "r_min": 2.2, "r_max": 12.0},
+  "physics": {"mass": 1.0, "cosmological_constant": 0.02, "dust_density": 1.0}
+}

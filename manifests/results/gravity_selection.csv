@@ -1,0 +1,1057 @@
+regime,candidate,coefficients,free_mask,normalization,record_type,total,nonzero,normalized_residual,normalized_exact,raw_residual_exact,denominator_exact,development_six_column_rank,development_low_geom_rank,basis_order,point_id,system,ij,r,r_exact,invariant,invariant_exact,parameters,invariant_formula,invariant_name,units
+GR,Einstein,"1/100,3/4,0,0,-3/2,0",000000,max(abs(Xc))/(max(row_sum(abs(X)))*max(abs(c))),summary,310,0,0.0,0,0,3561999146186735616/4563636118470721,5,,"g,order2,order4_A,order4_B,T,g_trace_T",,,,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,00,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,01,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,02,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,03,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,11,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,12,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,13,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,22,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,23,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-00,sds,33,29/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,00,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,01,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,02,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,03,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,11,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,12,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,13,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,22,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,23,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-01,sds,33,6,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,00,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,01,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,02,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,03,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,11,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,12,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,13,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,22,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,23,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-02,sds,33,31/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,00,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,01,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,02,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,03,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,11,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,12,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,13,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,22,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,23,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-holdout-03,sds,33,32/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-00,dust,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-01,dust,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-02,dust,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-holdout-03,dust,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-00,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-01,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-02,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-03,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-04,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-05,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-06,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-07,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-08,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-09,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-10,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,radiation-holdout-11,radiation,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,00,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,01,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,02,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,03,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,11,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,12,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,13,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,22,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,23,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-50,sds,33,67/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,00,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,01,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,02,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,03,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,11,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,12,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,13,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,22,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,23,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-51,sds,33,68/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,00,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,01,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,02,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,03,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,11,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,12,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,13,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,22,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,23,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-52,sds,33,69/5,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,00,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,01,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,02,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,03,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,11,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,12,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,13,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,22,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,23,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,sds-phase5-external-53,sds,33,14,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-50,dust,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-51,dust,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-52,dust,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,00,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,01,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,02,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,03,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,11,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,12,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,13,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,22,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,23,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,dust-phase5-external-53,dust,33,,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,00,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,01,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,02,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,03,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,11,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,12,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,13,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,22,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,23,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-00,rnds,33,7/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,00,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,01,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,02,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,03,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,11,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,12,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,13,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,22,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,23,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-01,rnds,33,9/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,00,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,01,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,02,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,03,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,11,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,12,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,13,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,22,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,23,11/2,,,,,,,
+GR,Einstein,,,,component,,,0.0,0,0,3561999146186735616/4563636118470721,,,,rnds-holdout-02,rnds,33,11/2,,,,,,,
+GR,H1,"0,0,1,0,0,0",000000,max(abs(Xc))/(max(row_sum(abs(X)))*max(abs(c))),summary,310,12,0.0005027640564565287,61213680475142074820397/121754289490332499040131000,109882220544/420021636125,2374666097457823744/4563636118470721,5,,"g,order2,order4_A,order4_B,T,g_trace_T",,,,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,00,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,01,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,02,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,03,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,11,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,12,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,13,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,22,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,23,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-00,sds,33,29/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,00,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,01,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,02,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,03,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,11,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,12,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,13,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,22,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,23,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-01,sds,33,6,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,00,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,01,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,02,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,03,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,11,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,12,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,13,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,22,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,23,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-02,sds,33,31/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,00,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,01,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,02,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,03,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,11,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,12,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,13,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,22,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,23,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-holdout-03,sds,33,32/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-00,dust,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-01,dust,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-02,dust,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-holdout-03,dust,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-00,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-01,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-02,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-03,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-04,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-05,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-06,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-07,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-08,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-09,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-10,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,radiation-holdout-11,radiation,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,00,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,01,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,02,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,03,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,11,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,12,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,13,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,22,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,23,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-50,sds,33,67/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,00,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,01,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,02,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,03,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,11,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,12,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,13,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,22,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,23,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-51,sds,33,68/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,00,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,01,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,02,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,03,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,11,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,12,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,13,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,22,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,23,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-52,sds,33,69/5,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,00,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,01,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,02,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,03,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,11,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,12,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,13,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,22,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,23,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,sds-phase5-external-53,sds,33,14,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-50,dust,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-51,dust,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-52,dust,33,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,00,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,01,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,02,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,03,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,11,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,12,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,13,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,22,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,23,,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,dust-phase5-external-53,dust,33,,,,,,,,
+GR,H1,,,,component,,,9.379399205819026e-06,4915277064143657889539521/524050310290044553972275200000,4308211204/882735153125,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,00,7/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,01,7/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,02,7/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,03,7/2,,,,,,,
+GR,H1,,,,component,,,1.6423574861872817e-05,1848272627980642005/112537778378043053190029,-26542080/3105815951,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,11,7/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,12,7/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,13,7/2,,,,,,,
+GR,H1,,,,component,,,0.0005027640564565287,61213680475142074820397/121754289490332499040131000,109882220544/420021636125,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,22,7/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,23,7/2,,,,,,,
+GR,H1,,,,component,,,0.0005027640564565287,61213680475142074820397/121754289490332499040131000,109882220544/420021636125,2374666097457823744/4563636118470721,,,,rnds-holdout-00,rnds,33,7/2,,,,,,,
+GR,H1,,,,component,,,2.874819469025778e-06,76528284925144935644987/26620205459746288535193600000,67076588/44840334375,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,00,9/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,01,9/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,02,9/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,03,9/2,,,,,,,
+GR,H1,,,,component,,,3.761111364373514e-06,45636361184707210/12133743663372974720541,-655360/334866879,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,11,9/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,12,9/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,13,9/2,,,,,,,
+GR,H1,,,,component,,,0.000239827561338864,661327257290651178657955/2757511495337392823850049536,1159298840/9289765827,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,22,9/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,23,9/2,,,,,,,
+GR,H1,,,,component,,,0.000239827561338864,661327257290651178657955/2757511495337392823850049536,1159298840/9289765827,2374666097457823744/4563636118470721,,,,rnds-holdout-01,rnds,33,9/2,,,,,,,
+GR,H1,,,,component,,,9.981454383464686e-07,48030074494858656010183201/48119314730752516513709004800000,42098075524/81054451878125,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,00,11/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,01,11/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,02,11/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,03,11/2,,,,,,,
+GR,H1,,,,component,,,1.1796697496263175e-06,6160908759935473350/5222570776174481644865621,-88473600/144132431399,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,11,11/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,12,11/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,13,11/2,,,,,,,
+GR,H1,,,,component,,,0.0001208790662869044,24282058150075458175170/200878935418332969366122059,348701982720/5543853902521,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,22,11/2,,,,,,,
+GR,H1,,,,component,,,0.0,0,0,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,23,11/2,,,,,,,
+GR,H1,,,,component,,,0.0001208790662869044,24282058150075458175170/200878935418332969366122059,348701982720/5543853902521,2374666097457823744/4563636118470721,,,,rnds-holdout-02,rnds,33,11/2,,,,,,,
+MK,Einstein,"1/100,3/4,0,0,-3/2,0",000000,max(abs(Xc))/(max(row_sum(abs(X)))*max(abs(c))),summary,60,24,0.05526136195549238,1625151/29408450,31257600/3129361,752856320000/4165179491,3,2,"g,order2,order4_A,order4_B,T,g_trace_T",,,,,,,,,,,
+MK,Einstein,,,,component,,,0.003313120184357797,1368873744178677/413167548416000000,-328647/548800,752856320000/4165179491,,,,mk-same_constants-00,mk,00,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-00,mk,01,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-00,mk,02,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-00,mk,03,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.0006492802510988174,491869832619/757561672000000,5196/44275,752856320000/4165179491,,,,mk-same_constants-00,mk,11,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-00,mk,12,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-00,mk,13,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.030085346202503176,252697274539479/8399347404500000,3882816/714025,752856320000/4165179491,,,,mk-same_constants-00,mk,22,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-00,mk,23,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.030085346202503176,252697274539479/8399347404500000,3882816/714025,752856320000/4165179491,,,,mk-same_constants-00,mk,33,7/2,,,,,,,
+MK,Einstein,,,,component,,,0.003292422419278824,963726735089107/292710537216000000,-231377/388800,752856320000/4165179491,,,,mk-same_constants-01,mk,00,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-01,mk,01,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-01,mk,02,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-01,mk,03,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.00042457242981179034,2403308566307/5660538456000000,2308/30075,752856320000/4165179491,,,,mk-same_constants-01,mk,11,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-01,mk,12,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-01,mk,13,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.04314091381234726,1090064959410119/25267544497356800,6542725/839056,752856320000/4165179491,,,,mk-same_constants-01,mk,22,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-01,mk,23,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.04314091381234726,1090064959410119/25267544497356800,6542725/839056,752856320000/4165179491,,,,mk-same_constants-01,mk,33,9/2,,,,,,,
+MK,Einstein,,,,component,,,0.003276872460464136,3947222626711/1204570112000000,-1261351/2129600,752856320000/4165179491,,,,mk-same_constants-02,mk,00,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-02,mk,01,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-02,mk,02,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-02,mk,03,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.000300699433096054,822054970451/2733809512000000,8684/159775,752856320000/4165179491,,,,mk-same_constants-02,mk,11,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-02,mk,12,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-02,mk,13,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.05526136195549238,1625151/29408450,31257600/3129361,752856320000/4165179491,,,,mk-same_constants-02,mk,22,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-same_constants-02,mk,23,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.05526136195549238,1625151/29408450,31257600/3129361,752856320000/4165179491,,,,mk-same_constants-02,mk,33,11/2,,,,,,,
+MK,Einstein,,,,component,,,0.0007786411715022789,309094133896798789/396966080409600000000,-74209079/527280000,752856320000/4165179491,,,,mk-different_constants-00,mk,00,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-00,mk,01,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-00,mk,02,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-00,mk,03,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.00047719053598946955,1661906616909/3482689809560000,12768/148031,752856320000/4165179491,,,,mk-different_constants-00,mk,11,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-00,mk,12,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-00,mk,13,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.010762638243901423,108633423223611/10093568209000000,100986912/51912025,752856320000/4165179491,,,,mk-different_constants-00,mk,22,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-00,mk,23,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.010762638243901423,108633423223611/10093568209000000,100986912/51912025,752856320000/4165179491,,,,mk-different_constants-00,mk,33,13/4,,,,,,,
+MK,Einstein,,,,component,,,0.0006929928195736982,615175231097141561/887707944038400000000,-147694771/1179120000,752856320000/4165179491,,,,mk-different_constants-01,mk,00,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-01,mk,01,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-01,mk,02,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-01,mk,03,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.0003102180752528257,2161728155829/6968414571160000,16608/296191,752856320000/4165179491,,,,mk-different_constants-01,mk,11,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-01,mk,12,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-01,mk,13,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.011711701488529855,189269921250531/16160753536614400,1136025/536648,752856320000/4165179491,,,,mk-different_constants-01,mk,22,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-01,mk,23,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.011711701488529855,189269921250531/16160753536614400,1136025/536648,752856320000/4165179491,,,,mk-different_constants-01,mk,33,17/4,,,,,,,
+MK,Einstein,,,,component,,,0.0006134527906070866,146644011647791339/239046938726400000000,-35207129/317520000,752856320000/4165179491,,,,mk-different_constants-02,mk,00,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-02,mk,01,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-02,mk,02,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-02,mk,03,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.0002184517314629906,6076996877369/27818488032440000,46688/1182419,752856320000/4165179491,,,,mk-different_constants-02,mk,11,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-02,mk,12,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-02,mk,13,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.011841715105282232,493319398006805139/41659455038464000000,118438929/55335200,752856320000/4165179491,,,,mk-different_constants-02,mk,22,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.0,0,0,752856320000/4165179491,,,,mk-different_constants-02,mk,23,21/4,,,,,,,
+MK,Einstein,,,,component,,,0.011841715105282232,493319398006805139/41659455038464000000,118438929/55335200,752856320000/4165179491,,,,mk-different_constants-02,mk,33,21/4,,,,,,,
+MK,H1,"0,0,1,0,0,0",000011,max(abs(Xc))/(max(row_sum(abs(X)))*max(abs(c))),summary,60,0,0.0,0,0,1505712640000/12495538473,3,2,"g,order2,order4_A,order4_B,T,g_trace_T",,,,,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,00,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,01,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,02,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,03,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,11,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,12,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,13,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,22,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,23,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-00,mk,33,7/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,00,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,01,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,02,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,03,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,11,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,12,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,13,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,22,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,23,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-01,mk,33,9/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,00,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,01,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,02,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,03,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,11,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,12,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,13,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,22,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,23,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-same_constants-02,mk,33,11/2,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,00,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,01,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,02,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,03,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,11,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,12,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,13,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,22,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,23,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-00,mk,33,13/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,00,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,01,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,02,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,03,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,11,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,12,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,13,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,22,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,23,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-01,mk,33,17/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,00,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,01,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,02,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,03,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,11,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,12,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,13,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,22,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,23,21/4,,,,,,,
+MK,H1,,,,component,,,0.0,0,0,1505712640000/12495538473,,,,mk-different_constants-02,mk,33,21/4,,,,,,,
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.0,3,3.0771555555555556,17309/5625,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.025,121/40,3.0429680690212324,6261957409863572161/2057845257600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.05,61/20,3.0093305410865834,25000027312997281/8307504600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.075,123/40,2.9762348486571453,242211696830676403/81381916800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.1,31/10,2.943672922433195,101945391037441/34632037500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.125,25/8,2.911636755104167,27951712849/9600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.15,63/20,2.8801184086669505,144032993546389/50009400000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.175,127/40,2.849110020939362,7115334754241018881/2497388553600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.2,16/5,2.8186038113346354,432937545421/153600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.225,129/40,2.7885920859577613,274568872667457043/98461468800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.25,13/4,2.7590672420798175,75649650721/27418560000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.275,131/40,2.7300217720421327,7718315483469006241/2827199241600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.3,33/10,2.701448266638132,4449589208083/1647112500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.325,133/40,2.6733394180170063,1147186054457474263/429120988800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.35,67/20,2.645688022149954,31988147677556641/12090672600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.375,27/8,2.6184869808965594,791649473203/302330880000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.4,17/5,2.591729303705974,253668542783/97876171875,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.425,137/40,2.5654081089848537,8675808649967680321/3381843465600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.45,69/20,2.539516625161516,1279189569423283/503713800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.475,139/40,2.514048191473479,9009569347211683681/3583689993600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.5,7/2,2.4889962585034016,7317649/2940000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.525,141/40,2.4643543884864942,346327582658807923/140534812800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.55,71/20,2.440116255410636,37204473531245761/15247008600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.575,143/40,2.416275644928758,9699779444550883201/4014351369600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.6,18/5,2.3928264541015087,21804631063/9112500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.625,29/8,2.369762690986772,25744713612961/10863836160000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.65,73/20,2.347078474091293,39991740091894081/17038944600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.675,147/40,2.3247680316984454,55138937446916149/23718038400000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.7,37/10,2.302825701085033,161844979453921/70281037500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.725,149/40,2.2812459276389925,10794149112749128801/4731690249600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.75,15/4,2.260023263888889,6508867/2880000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.775,151/40,2.2391523684552084,11175389518127131201/4990901769600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.8,19/5,2.218628004932641,338828695583/152719921875,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.825,153/40,2.198445040711771,428340170530607443/194837788800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.85,77/20,2.178598445747917,6564373755935383/3013117800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.875,31/8,2.1590832912841886,30627206557441/14185282560000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.9,39/10,2.13989474853526,6875722565203/3213112500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.925,157/40,2.1210280873377885,12371326314573386401/5832702729600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.95,79/20,2.1024786747729127,49135028809906561/23370048600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,3.975,159/40,2.0842419737657836,473635344769960723/227245852800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.0,4,2.0663135416666667,1983661/960000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.025,161/40,2.0486890288177353,1887785903751270583/921460444800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.05,81/20,2.031364177109326,1943190377364883/956593800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.075,163/40,2.0143348185290697,13650649334318121121/6776752905600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.1,41/10,1.9975968737070215,211677425229121/105966037500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.125,33/8,1.9811463504595992,1336594808083/674657280000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.15,83/20,1.9649793423348965,55952772232139041/28474992600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.175,167/40,1.9490920271616776,14553567436961135041/7466844681600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.2,21/5,1.9334806656041463,2331505787/1205859375,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.225,169/40,1.918141599724363,15020995489183179841/7831014921600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.25,17/4,1.9030712515540005,152588557441/80180160000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.275,171/40,1.8882661216769554,574057125178216243/304012828800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.3,43/10,1.8737227878241602,240220700277601/128205037500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.325,173/40,1.8594379034818007,15989589898476091681/8599152393600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.35,87/20,1.8454081965140077,2349399878349523/1273105800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.375,35/8,1.8316304678009596,9649908487/5268480000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.4,22/5,1.8181015898932222,998205951661/549037500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.425,177/40,1.8048185056830455,629845556337850003/348979996800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.45,89/20,1.79177822709324,67452108805702081/37645344600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.475,179/40,1.7789778337841662,17532905568888713761/9855606537600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.5,9/2,1.7664144718792867,25754323/14580000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.525,181/40,1.7540853527096647,18073249937823500641/10303517961600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.55,91/20,1.7419877515777107,10239149325164503/5877853800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.575,183/40,1.730119006540432,689902637058339283/398760220800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.6,23/5,1.7184765172123695,563554906703/327938671875,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.625,37/8,1.7070577435883658,49141264093921/28787112960000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.65,93/20,1.695860204886253,2819092522098163/1662337800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.675,187/40,1.6848814784095105,19779122279180183521/11739177225600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.7,47/10,1.6741191984299029,306343786661761/182988037500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.725,189/40,1.6635710550900726,15402810093979747/9258883200000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.75,19/4,1.653234793326031,206833163041/125108160000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.775,191/40,1.643108211809461,20992824165652216321/12776288265600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.8,24/5,1.6331891619097223,47035847863/28800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.825,193/40,1.6234755466754196,21624507272918976001/13319884809600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.85,97/20,1.6139653198353843,85729913594376961/53117568600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.875,39/8,1.6046564848188902,2111873765203/1316090880000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.9,49/10,1.595547093794916,49275061509943/30882862500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.925,197/40,1.586635246730246,22941047043948987361/14458929417600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.95,99/20,1.5779190904661924,3368317294232563/2134657800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,4.975,199/40,1.5693968178137108,23627420271553118401/15055096329600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.0,5,1.5610666666666666,2927/1875,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.025,201/40,1.5529269191330042,901244685646263763/580352284800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.05,101/20,1.5449759006835655,96462487056280801/62436240600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.075,203/40,1.5372119793182963,3580066591669140823/2328934876800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.1,51/10,1.5296335647495707,14372609058163/9396112500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.125,41/8,1.5222391076023645,66070792749121/43403688960000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.15,103/20,1.515027098631006,102310580813876161/67530528600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.175,207/40,1.5079960679522209,984439564986159763/652813084800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.2,26/5,1.5011445842942006,1607782142701/1071037500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.225,209/40,1.4944712542614067,27374358048861717121/18317085705600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.25,21/4,1.4879747216148365,1469880949/987840000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.275,211/40,1.4816536665674667,28193419558390152481/19028346633600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.3,53/10,1.4755068050945976,436592190411361/295893037500000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.325,213/40,1.4695328882588155,1075487068092719923/731856412800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.35,107/20,1.4637307015492975,115119141798319201/78647760600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.375,43/8,1.4580990642351852,76568840277601/52512783360000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.4,27/5,1.4526368287327474,33506543789/23066015625,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.425,217/40,1.4473428799860666,4401326203647273463/3040969948800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.45,109/20,1.4422161348609748,122148346416901921/84694896600000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.475,219/40,1.437255541551976,1175487242330261683/817869340800000000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial,,,,,,,,,,,charged-dS,,5.5,11/2,1.4324600790018898,1258358881/878460000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial_holdout,,,,,,,,,,,charged-dS,,3.5,7/2,2.4889962585034016,7317649/2940000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial_holdout,,,,,,,,,,,charged-dS,,4.5,9/2,1.7664144718792867,25754323/14580000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+GR,,,,,radial_holdout,,,,,,,,,,,charged-dS,,5.5,11/2,1.4324600790018898,1258358881/878460000,"M=1,Lambda=1/100,chi=3/2,q=1,Qgeom^2=3/4",(r**8 + 180000*r**2 - 270000*r + 118125)/(3750*r**4),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.0,3,14.688802083333334,11281/768,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.025,121/40,14.945572450652278,175054501/11712800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.05,61/20,15.204986562751948,11315551/744200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.075,123/40,15.467040204243506,62400227/4034400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.1,31/10,15.731729318418314,24189107/1537600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.125,25/8,15.99905,319981/20000,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.15,63/20,16.268998488284204,4304777/264600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.175,127/40,16.54157116064232,213439201/12903200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.2,16/5,16.816764526367187,27552587/1638400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.225,129/40,17.094575220840095,75858887/4437600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.25,13/4,17.375,139/8,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.275,131/40,17.658035735097023,242423641/13728800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.3,33/10,17.9436794077135,10421689/580800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.325,133/40,18.231928105037028,258003661/14151200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.35,67/20,18.522779015370908,16629751/897800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.375,27/8,18.81622942386831,146315/7776,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.4,17/5,19.11227670847751,35350067/1849600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.425,137/40,19.410918336086098,291458821/15015200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.45,69/20,19.712151858853183,6256637/317400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.475,139/40,20.015974910718906,309382921/15456800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.5,7/2,20.322385204081634,63731/3136,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.525,141/40,20.631380526633468,109379327/5301600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.55,71/20,20.942958738345567,21114691/1008200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.575,143/40,21.25711776859504,2057689/96800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.6,18/5,21.573855613425927,14911849/691200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.625,29/8,21.89317033293698,589189/26912,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.65,73/20,22.215060048789642,23676811/1065800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.675,147/40,22.539522941829794,129881747/5762400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.7,37/10,22.866557249817387,50086907/2190400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.725,149/40,23.196161265258322,411982381/17760800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.75,15/4,23.528333333333332,14117/600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.775,151/40,23.863071849918864,435281521/18240800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.8,19/5,24.200375259695292,55912547/2310400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.825,153/40,24.540242054338076,153190007/6242400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.85,77/20,24.882670770787655,29505871/1185800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.875,31/8,25.227659989594173,775801/30752,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.9,39/10,25.575208333333332,122761/4800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.925,157/40,25.925314465089862,511226461/19719200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.95,79/20,26.277977087005286,32800171/1248200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,3.975,159/40,26.633194938886913,179550347/6741600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.0,4,26.990966796875,110555/4096,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.025,161/40,27.351291472165425,567178261/20736800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.05,81/20,27.714167809785092,12122177/437400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.075,163/40,28.079594687417668,596837401/21255200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.1,41/10,28.447571014277216,76512587/2689600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.125,33/8,28.818095730027547,334751/11616,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.15,83/20,29.191167803745103,40219591/1377800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.175,167/40,29.566786232923373,659670481/22311200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.2,21/5,29.944950042517007,28172209/940800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.225,169/40,30.325658284023667,4100029/135200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.25,17/4,30.708910034602077,70999/2312,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.275,171/40,31.09470439622448,242464067/7797600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.3,43/10,31.483040494862088,93139427/2958400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.325,173/40,31.873917479701962,763163581/23943200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.35,87/20,32.26733452239397,16282097/504600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.375,35/8,32.66329081632653,1280401/39200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.4,22/5,33.061785575929754,102412187/3097600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.425,177/40,33.46281803600498,279561767/8354400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.45,89/20,33.86638745107941,53651131/1584200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.475,179/40,34.27249309478481,878499961/25632800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.5,9/2,34.68113425925926,59929/1728,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.525,181/40,35.09231025457098,919727341/26208800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.55,91/20,35.506020408163266,347959/9800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.575,183/40,35.92226406431963,320800187/8930400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.6,23/5,36.34104058364839,123036227/3385600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.625,37/8,36.76234934258583,1610485/43808,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.65,93/20,37.1861897329171,21441557/576600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.675,187/40,37.612561161314304,1052218921/27975200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.7,47/10,38.041463048890904,134453747/3534400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.725,189/40,38.472894830771814,366477407/9525600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.75,19/4,38.90685595567867,112363/2888,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.775,191/40,39.34334588552945,1148227681/29184800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.8,24/5,39.78236409505208,48884569/1228800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.825,193/40,40.22391007141131,1198640341/29799200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.85,97/20,40.667983313848445,76529011/1881800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.875,39/8,41.114583333333336,3947/96,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.9,49/10,41.56370965222824,159671147/3841600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.925,197/40,42.015361803962996,1304459341/31047200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.95,99/20,42.46953933272115,27749597/653400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,4.975,199/40,42.92624179313653,1359937681/31680800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.0,5,43.38546875,277667/6400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.025,201/40,43.847219777975795,472392407/10773600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.05,101/20,44.31149446132732,90404311/2040200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.075,203/40,44.778292393651874,1476214921/32967200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.1,51/10,45.24761317762399,62767489/1387200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.125,41/8,45.71945642474717,2459341/53792,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.15,103/20,46.19382175511358,98014051/2121800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.175,207/40,46.670708797171464,533278187/11426400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.2,26/5,47.1501171875,1207043/25600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.225,209/40,47.632046570591335,1664492341/34944800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.25,21/4,48.11649659863946,56585/1176,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.275,211/40,48.603466931335774,1731099961/35616800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.3,53/10,49.09295723567106,220643387/4494400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.325,213/40,49.58496718574357,599898767/12098400,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.35,107/20,50.079496462573154,114672031/2289800,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.375,43/8,50.57654475392104,2992513/59168,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.4,27/5,51.076111754115225,79433569/1555200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.425,217/40,51.578197163881164,1943012581/37671200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.45,109/20,52.08280069017759,123759151/2376200,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.475,219/40,52.58992204603741,672604067/12789600,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,same_constants,,5.5,11/2,53.09956095041322,411203/7744,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial_holdout,,,,,,,,,,,same_constants,,3.5,7/2,20.322385204081634,63731/3136,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial_holdout,,,,,,,,,,,same_constants,,4.5,9/2,34.68113425925926,59929/1728,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial_holdout,,,,,,,,,,,same_constants,,5.5,11/2,53.09956095041322,411203/7744,"beta=1/4,gamma=1/2,k=0",(512*r**4 - 384*r**3 + 144*r**2 + 312*r + 507)/(256*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.0,3,2.8469925925925925,48043/16875,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.025,121/40,2.867858402072156,134362607567163/46851200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.05,61/20,2.8890938792210874,6450190994749/2232600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.075,123/40,2.910688924266592,422743802258201/145238400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.1,31/10,2.932633739271592,35228262793/12012500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.125,25/8,2.9549188151041665,45387553/15360000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.15,63/20,2.9775349191152265,144708197069/48600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.175,127/40,3.00047308348059,154862817163067/51612800000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.2,16/5,3.0237245941666666,3628469513/1200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.225,129/40,3.047280980481748,486814106843489/159753600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.25,13/4,3.0711340051775147,166086927/54080000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.275,131/40,3.0952756550677467,509933044959529/164745600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.3,33/10,3.119698132133456,127400672471/40837500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.325,133/40,3.1443938450856996,3632403769843/1155200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.35,67/20,3.1693554013592484,8536341838021/2693400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.375,27/8,3.1945755995120315,35771068601/11197440000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.4,17/5,3.2200474220069206,363513166/112890625,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.425,137/40,3.2457640283539404,584829552462481/180182400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.45,69/20,3.2717187485923827,9345991777229/2856600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.475,139/40,3.2979050770936253,203900236782483/61827200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.5,7/2,3.324316666666667,199459/60000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.525,141/40,3.350947322949513,639553763784569/190857600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.55,71/20,3.377790999070621,3405488885263/1008200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.575,143/40,3.4048417905655586,668405853842641/196310400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.6,18/5,3.4320939305349794,5212492657/1518750000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.625,29/8,3.4595417850308414,14896510163/4305920000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.65,73/20,3.4871798486585974,11149908848101/3197400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.675,147/40,3.515002740383834,14881115601689/4233600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.7,37/10,3.5430051995325056,60629676477/17112500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.725,149/40,3.571182081974578,761124608658409/213129600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.75,15/4,3.5995283564814815,1243997/345600,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.775,151/40,3.6280391012483415,264713342552203/72963200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.8,19/5,3.6567095005724837,1546959527/423046875,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.825,153/40,3.6855348416801985,828236977045361/224726400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.85,77/20,3.7145105116942148,89891154383/24200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.875,31/8,3.7436319947347596,55259602129/14760960000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.9,39/10,3.772894869147491,215196491099/57037500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.925,157/40,3.802294804851959,299912846863347/78876800000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.95,79/20,3.8318275608046255,14348661484189/3744600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,3.975,159/40,3.8614889825707754,937174108496369/242697600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.0,4,3.891275,155651/40000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.025,161/40,3.9211816250001967,19913328764401/5078400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.05,81/20,3.9512049494053243,15554313403829/3936600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.075,163/40,3.9813411429324,338496809045027/85020800000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.1,41/10,4.0115864512234785,252880380919/63037500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.125,33/8,4.041937193968568,67609645121/16727040000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.15,83/20,4.072389763105676,5610938615607/1377800000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.175,167/40,4.102940621094342,1098498345424321/267734400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.2,21/5,4.133586299259259,43596418/10546875,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.225,169/40,4.164323396200708,380599169660443/91395200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.25,17/4,4.195148576268743,1163902021/277440000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.275,171/40,4.2260585680981935,1186312114461689/280713600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.3,43/10,4.257050163201731,98391071897/23112500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.325,173/40,4.28812021461835,1232055839071801/287318400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.35,87/20,4.319265635614788,19615512957581/4541400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.375,35/8,4.3504833984375,890979/204800,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.4,22/5,4.381770533112948,9941141897/2268750000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.425,177/40,4.413124126294066,1327284151225601/300758400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.45,89/20,4.444541320150865,7041042359383/1584200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.475,179/40,4.476019311303255,1376794893633289/307593600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.5,9/2,4.507555349794239,21906719/4860000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.525,181/40,4.539146738101735,475862356118243/104835200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.55,91/20,4.570790830187376,463478190181/101400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.575,183/40,4.6024850305806915,1479673163415521/321494400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.6,23/5,4.634226793497165,957619521/206640625,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.625,37/8,4.666013621988754,98116187881/21027840000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.65,93/20,4.697843067125486,24378986812541/5189400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.675,187/40,4.729712727206839,529258637944627/111900800000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.7,47/10,4.76162024700166,394440717211/82837500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.725,189/40,4.793563317015461,33547273517801/6998400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.75,19/4,4.8255396727839335,557446343/115520000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.775,191/40,4.857547094191637,1701198485214769/350217600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.8,24/5,4.889583404814815,13201875193/2700000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.825,193/40,4.921646471287375,586644510108747/119196800000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.85,97/20,4.953734202689092,27965811067861/5645400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.875,39/8,4.985844549955142,116482092449/23362560000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.9,49/10,5.017975505306122,3073509997/612500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.925,197/40,5.05012510169774,1881506928689161/372566400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.95,99/20,5.0822914122893925,29886922879109/5880600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,4.975,199/40,5.1144725499308965,648122327839403/126723200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.0,5,5.1466666666666665,386/75,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.025,201/40,5.178871953256646,2008623415521809/387849600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.05,101/20,5.211086638713361,10631658960303/2040200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.075,203/40,5.243308989854464,42332379460489/8073600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.1,51/10,5.275537310870178,514562720459/97537500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.125,41/8,5.307769942905079,45682489723/8606720000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.15,103/20,5.340005263653659,33991269505261/6365400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.175,207/40,5.372241686969166,2209873766831441/411350400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.2,26/5,5.404477662485207,5708479531/1056250000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.225,209/40,5.436711675249653,2279817625791169/419337600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.25,21/4,5.46894224537037,47251661/8640000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.275,211/40,5.5011679276723555,783735991385283/142467200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.3,53/10,5.533387311365848,582873185911/105337500000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.325,213/40,5.565599019725016,2424054354488681/435542400000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.35,107/20,5.597801709776836,12817846355047/2289800000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.375,43/8,5.629994071999786,159895434841/28400640000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.4,27/5,5.662174830032007,4837178263/854296875,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.425,217/40,5.694342740388593,17511242795243/3075200000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.45,109/20,5.726496592187667,40821903607069/7128600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.475,219/40,5.758635206884954,2651423070311129/460425600000000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial,,,,,,,,,,,different_constants,,5.5,11/2,5.790757438016529,14013633/2420000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial_holdout,,,,,,,,,,,different_constants,,3.25,13/4,3.0711340051775147,166086927/54080000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial_holdout,,,,,,,,,,,different_constants,,4.25,17/4,4.195148576268743,1163902021/277440000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units
+MK,,,,,radial_holdout,,,,,,,,,,,different_constants,,5.25,21/4,5.46894224537037,47251661/8640000,"beta=1/3,gamma=1/4,k=1/100",(18*r**6 - 450*r**5 + 3900*r**4 - 3750*r**3 + 1875*r**2 + 8750*r + 30625)/(7500*r**2),r^4 R_abcd R^abcd,dimensionless invariant; areal radius in source model units

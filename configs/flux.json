@@ -1,0 +1,5 @@
+{
+  "seed": 20261221,
+  "grid": {"nx": 128, "nt": 97, "t_max": 0.4},
+  "physics": {"diffusivity": 0.02, "coefficient_amplitude": 0.2, "coefficient_offset": 0.8}
+}

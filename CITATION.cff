@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "DEDUCE"
+message: "Please cite the DEDUCE (Deductive Equation Discovery Under Conservation and Equivariance) paper and this software package."
+type: software
+authors:
+  - family-names: Zhu
+    given-names: Ziyuan
+  - family-names: Bao
+    given-names: Ming
+  - family-names: Shi
+    given-names: Yuhao
+  - family-names: Chen
+    given-names: Zhaonan
+  - family-names: Gao
+    given-names: Yan
+  - family-names: Ding
+    given-names: Dongliang
+  - family-names: Xin
+    given-names: Heng
+  - family-names: Chen
+    given-names: Zhifei
+  - family-names: Lu
+    given-names: Minghui
+version: 0.1.0
+date-released: 2026-12-21
+license: BSD-3-Clause
