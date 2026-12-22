@@ -34,6 +34,11 @@ def generate_transport(config: dict, output: Path) -> dict:
 
 def generate_flux(config: dict, output: Path) -> dict:
     """Generate a variable-coefficient conservative flux field."""
+    if "conditions" in config:
+        from .flux import generate_conditions
+
+        return generate_conditions(config, output)
+
     x, t = _grid(config)
     diffusivity = float(config["physics"]["diffusivity"])
     amplitude = float(config["physics"]["coefficient_amplitude"])

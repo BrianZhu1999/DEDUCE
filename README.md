@@ -34,7 +34,7 @@ Each run writes the generated fields, the selected equation terms, the protocol 
 
 - `src/deduce/`: exact constraint algebra, field generators and result utilities.
 - `cases/transport/`: scalar advection-diffusion case.
-- `cases/flux/`: variable-coefficient conservative flux case.
+- [`cases/flux/`](cases/flux/): three prescribed velocity profiles at 0% and 1% noise, with [results for each condition](manifests/results/flux_profiles.csv).
 - `cases/compressible_flow/`: three-dimensional compressible-flow case.
 - `cases/gravity/`: metric, matter and candidate-tensor case.
 - `baselines/`: method adapters and protocol metadata for the paper comparisons.

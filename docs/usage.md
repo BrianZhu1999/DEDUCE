@@ -21,6 +21,8 @@ python scripts/run_cases.py --case gravity --config configs/gravity.json --outpu
 
 The output directory contains `fields.npz` or `observations.npz`, `metadata.json`, `equations.json` and `run.json`.
 
+The [flux case](../cases/flux/) stores the six observation archives under `runs/flux/flux/<condition>/observations.npz`. The condition identifiers match the [coefficient estimates](../manifests/results/flux_profiles.csv) for Extended Data Fig. 1b.
+
 ## Tests
 
 ```bash
