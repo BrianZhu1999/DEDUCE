@@ -6,15 +6,13 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from deduce.fields import generate_transport, generate_flux, generate_compressible_flow_smoke, generate_gravity_smoke
+from deduce.fields import generate_transport, generate_flux
 from deduce.results import write_run_record
 
 
 WRITERS = {
     "transport": generate_transport,
     "flux": generate_flux,
-    "compressible_flow": generate_compressible_flow_smoke,
-    "gravity": generate_gravity_smoke,
 }
 
 
@@ -30,7 +28,7 @@ def run_case(name: str, config: dict, output: Path) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--case", choices=["transport", "flux", "compressible_flow", "gravity", "all"], required=True)
+    parser.add_argument("--case", choices=["transport", "flux", "all"], required=True)
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()

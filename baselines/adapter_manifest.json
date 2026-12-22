@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "records": {
+    "scalar_transport": {
+      "entrypoint": "baselines/sparse_adapter.py",
+      "methods": ["PDE-FIND", "STLSQ", "OMP", "LASSO"],
+      "protocol": "baselines/transport_protocol.json",
+      "input": "npz archive with x, t and u arrays",
+      "output": "JSON equation record"
+    },
+    "compressible_flow": {
+      "entrypoint": null,
+      "methods": ["PDE-FIND", "OMP", "LASSO", "SR3", "STLSQ"],
+      "protocol": "baselines/compressible_flow_protocol.json",
+      "input": "paper field schema",
+      "output": "equation record"
+    }
+  },
+  "protocol_sources": {
+    "transport": "frozen transport benchmark protocol",
+    "compressible_flow": "DEDUCE Methods, Regression baselines for compressible flow"
+  }
+}

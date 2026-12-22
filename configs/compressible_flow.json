@@ -1,5 +1,0 @@
-{
-  "seed": 20261221,
-  "grid": {"n": 24},
-  "physics": {"gamma": 1.4, "viscosity": 0.01}
-}

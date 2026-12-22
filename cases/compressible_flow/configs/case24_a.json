@@ -1,0 +1,93 @@
+{
+  "general": {
+    "case_name": "ns_periodic_24",
+    "end_time": 0.24,
+    "save_path": "raw24",
+    "save_dt": 0.004,
+    "end_step": 120
+  },
+  "domain": {
+    "x": {
+      "cells": 24,
+      "range": [
+        0,
+        6.283185307179586
+      ]
+    },
+    "y": {
+      "cells": 24,
+      "range": [
+        0,
+        6.283185307179586
+      ]
+    },
+    "z": {
+      "cells": 24,
+      "range": [
+        0,
+        6.283185307179586
+      ]
+    },
+    "decomposition": {
+      "split_x": 1,
+      "split_y": 1,
+      "split_z": 1
+    }
+  },
+  "boundary_conditions": {
+    "east": {
+      "type": "PERIODIC"
+    },
+    "west": {
+      "type": "PERIODIC"
+    },
+    "north": {
+      "type": "PERIODIC"
+    },
+    "south": {
+      "type": "PERIODIC"
+    },
+    "top": {
+      "type": "PERIODIC"
+    },
+    "bottom": {
+      "type": "PERIODIC"
+    }
+  },
+  "initial_condition": {
+    "rho": "lambda x,y,z: 1.0 + 0.1*jnp.sin(x)+0.05*jnp.cos(y)",
+    "u": "lambda x,y,z: 0.25*jnp.sin(x)+0.10*jnp.cos(z)",
+    "v": "lambda x,y,z: 0.20*jnp.sin(y)+0.10*jnp.cos(x)",
+    "w": "lambda x,y,z: 0.15*jnp.sin(z)+0.10*jnp.cos(y)",
+    "p": "lambda x,y,z: 1.0+0.08*jnp.cos(x+y+z)+0.04*jnp.sin(2*x-y)"
+  },
+  "material_properties": {
+    "equation_of_state": {
+      "model": "IdealGas",
+      "specific_heat_ratio": 1.6666666666666667,
+      "specific_gas_constant": 1.0
+    },
+    "transport": {
+      "dynamic_viscosity": {
+        "model": "CUSTOM",
+        "value": 0.08
+      },
+      "bulk_viscosity": 0.0,
+      "thermal_conductivity": {
+        "model": "CUSTOM",
+        "value": 0.1
+      }
+    }
+  },
+  "output": {
+    "primitives": [
+      "density",
+      "velocity",
+      "pressure",
+      "temperature"
+    ],
+    "conservatives": [
+      "energy"
+    ]
+  }
+}

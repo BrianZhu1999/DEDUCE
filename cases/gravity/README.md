@@ -1,3 +1,19 @@
 # Gravity case
 
-The case schema contains metric and matter fields together with candidate tensors labelled by dimension and differential order. The analytic smoke generator writes a Schwarzschild-de Sitter lapse and a dust-density profile; the full workflow uses the same tensor labels and run-record schema for the Einstein and higher-order gravity calculations.
+This case uses the Einstein Toolkit parameter files for the analytical
+initial data and numerical-relativity evolution used in the manuscript. The
+repository stores the initial-data and evolution parameter files and a runner
+that records the exact command and output directory. The Einstein Toolkit
+executable is the solver dependency.
+
+Run on `super-server` from the repository root:
+
+```bash
+python cases/gravity/generate_data.py \
+  --executable /path/to/cactus_dustsupp \
+  --parameter-file cases/gravity/configs/initial.par \
+  --output runs/gravity/initial --mpi 4
+```
+
+The evolution uses `cases/gravity/configs/dust.par`. Model-selection,
+convergence and term-amplitude records are in `manifests/results/`.

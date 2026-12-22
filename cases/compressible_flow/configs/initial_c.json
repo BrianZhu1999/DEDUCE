@@ -1,0 +1,171 @@
+{
+  "label": "C",
+  "version": 1,
+  "coordinate_order": [
+    "x",
+    "y",
+    "z"
+  ],
+  "domain": "[0,2*pi)^3",
+  "boundary": "periodic",
+  "sample": "cell centres x_j=2*pi*(j+0.5)/N",
+  "grids": [
+    24,
+    48,
+    96
+  ],
+  "precision": "float64",
+  "phase_unit": "radian",
+  "units": "same as phase 4",
+  "physical_parameters": {
+    "gamma": 1.6666666666666667,
+    "R": 1,
+    "dynamic_viscosity": 0.08,
+    "bulk_viscosity": 0,
+    "thermal_conductivity": 0.1
+  },
+  "base": {
+    "rho": 1,
+    "T": 1,
+    "velocity": [
+      0,
+      0,
+      0
+    ]
+  },
+  "equation_of_state": {
+    "p": "rho*R*T",
+    "E": "p/(gamma-1)+rho*(u*u+v*v+w*w)/2"
+  },
+  "rho": [
+    {
+      "k": [
+        1,
+        0,
+        -1
+      ],
+      "trig": "cos",
+      "phase": 0.25,
+      "amplitude": 0.075
+    },
+    {
+      "k": [
+        0,
+        1,
+        2
+      ],
+      "trig": "sin",
+      "phase": -0.35,
+      "amplitude": 0.045
+    }
+  ],
+  "T": [
+    {
+      "k": [
+        2,
+        1,
+        -1
+      ],
+      "trig": "sin",
+      "phase": -0.2,
+      "amplitude": 0.1
+    },
+    {
+      "k": [
+        1,
+        -2,
+        1
+      ],
+      "trig": "cos",
+      "phase": 0.45,
+      "amplitude": 0.065
+    },
+    {
+      "k": [
+        1,
+        1,
+        -1
+      ],
+      "trig": "sin",
+      "phase": 0.75,
+      "amplitude": 0.04
+    }
+  ],
+  "velocity": [
+    {
+      "k": [
+        1,
+        1,
+        -2
+      ],
+      "trig": "cos",
+      "phase": 0.3,
+      "amplitude": [
+        0.06,
+        0.06,
+        -0.12
+      ],
+      "polarization": "longitudinal"
+    },
+    {
+      "k": [
+        2,
+        1,
+        0
+      ],
+      "trig": "sin",
+      "phase": -0.4,
+      "amplitude": [
+        0.08,
+        0.04,
+        0
+      ],
+      "polarization": "longitudinal"
+    },
+    {
+      "k": [
+        1,
+        2,
+        1
+      ],
+      "trig": "sin",
+      "phase": 0.55,
+      "amplitude": [
+        0.12,
+        -0.06,
+        0
+      ],
+      "polarization": "transverse"
+    },
+    {
+      "k": [
+        1,
+        1,
+        0
+      ],
+      "trig": "cos",
+      "phase": -0.65,
+      "amplitude": [
+        0.075,
+        -0.075,
+        0.11
+      ],
+      "polarization": "transverse"
+    },
+    {
+      "k": [
+        0,
+        1,
+        -2
+      ],
+      "trig": "cos",
+      "phase": 0.15,
+      "amplitude": [
+        0.07,
+        0.08,
+        0.04
+      ],
+      "polarization": "transverse"
+    }
+  ]
+}

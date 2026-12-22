@@ -1,30 +1,40 @@
-# DEDUCE commands
+# Usage
 
-All commands use repository-relative paths and write a new run directory.
-
-## Smoke run
-
-```bash
-python scripts/run_cases.py --case all --config configs/smoke.json --output runs/smoke
-```
-
-This creates compact transport, flux, compressible-flow and gravity fields and checks the common result schema.
-
-## Paper cases
+## Transport and flux
 
 ```bash
 python scripts/run_cases.py --case transport --config configs/transport.json --output runs/transport
 python scripts/run_cases.py --case flux --config configs/flux.json --output runs/flux
-python scripts/run_cases.py --case compressible_flow --config configs/compressible_flow.json --output runs/compressible_flow
-python scripts/run_cases.py --case gravity --config configs/gravity.json --output runs/gravity
 ```
 
-The output directory contains `fields.npz` or `observations.npz`, `metadata.json`, `equations.json` and `run.json`.
+The flux run creates six condition directories. Each directory contains
+`observations.npz`, `metadata.json` and the run record.
 
-The [flux case](../cases/flux/) stores the six observation archives under `runs/flux/flux/<condition>/observations.npz`. The condition identifiers match the [coefficient estimates](../manifests/results/flux_profiles.csv) for Extended Data Fig. 1b.
+## Compressible flow
 
-## Tests
+The JAX-Fluids runner must execute on `super-server`:
 
 ```bash
-pytest -q
+python cases/compressible_flow/generate_data.py \
+  --case cases/compressible_flow/configs/case48_a.json \
+  --numerical cases/compressible_flow/configs/numerical.json \
+  --output runs/compressible_flow/a48 --grid 48 --trajectory a
 ```
+
+## Gravitation
+
+The Einstein Toolkit runner must execute on `super-server`:
+
+```bash
+python cases/gravity/generate_data.py \
+  --executable /path/to/cactus_dustsupp \
+  --parameter-file cases/gravity/configs/initial.par \
+  --output runs/gravity/initial --mpi 4
+```
+
+## Constrained fitting
+
+`deduce.discovery.ConstraintCompiler` accepts a constraint matrix `A` and
+right-hand side `b`, and returns a particular solution and a null-space basis.
+`fit_sparse` then estimates coefficients in that constrained space from a
+feature matrix and measured derivative vector.

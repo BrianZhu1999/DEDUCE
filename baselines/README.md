@@ -1,11 +1,25 @@
 # Baseline adapters
 
-The case workflows use protocol adapters with a common input and output schema. Each adapter records its method name, version, candidate-space definition, stopping rule and returned equation terms in the case record.
+The repository exposes a small, runnable adapter for the scalar transport
+schema. It consumes the observation archive written by the transport case
+generator (`x`, `t` and `u`) and returns one JSON equation record. The feature
+library is `u_x` and `u_xx`; the protocol grid is in
+[`transport_protocol.json`](transport_protocol.json).
 
-The transport comparison uses DISCOVER, DeepMoD, E-WSINDy, PIGP, SGA-PDE, SINDy-PI, Weak-SINDy and WeakIdent. The compressible-flow comparison uses PDE-FIND, OMP, LASSO, SR3 and STLSQ. The adapter interface is:
-
-```text
-fit(observations, config) -> equation_record
+```bash
+python baselines/sparse_adapter.py \
+  --method PDE-FIND \
+  --observations runs/transport/transport/observations.npz \
+  --output runs/transport/pde_find.json
 ```
 
-Published implementations remain attributable to their original authors. The case record reserves fields for the exact package version or commit used by each adapter.
+Available estimators are `PDE-FIND`, `STLSQ`, `OMP` and `LASSO`. Their grids
+follow the frozen transport protocol recorded in
+`transport_protocol.json`. The adapter reads observations
+only and never uses a reference equation or a result archive.
+
+The compressible-flow comparison is registered in
+[`compressible_flow_protocol.json`](compressible_flow_protocol.json). It records
+the three-grid split, the 279-dimensional operator space and the five estimator
+grids used by the paper. The adapter registry is in
+[`adapter_manifest.json`](adapter_manifest.json).

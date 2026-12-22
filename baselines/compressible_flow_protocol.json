@@ -1,0 +1,41 @@
+{
+  "case": "compressible_flow",
+  "operator_space": 279,
+  "grids": [24, 48, 96],
+  "training_flow": "A",
+  "selection_flow": "B",
+  "evaluation_flow": "C",
+  "selection": {
+    "criterion": "L_s - L_s_star <= D_s + D_s_star",
+    "tie_break": ["expanded_term_count", "validation_residual", "hyperparameter_order"]
+  },
+  "methods": {
+    "PDE-FIND": {
+      "solver": "sequential_threshold_ridge",
+      "ridge": 1e-6,
+      "threshold": [1e-5, 1e-4, 1e-3, 1e-2, 1e-1],
+      "iterations": 10
+    },
+    "OMP": {
+      "solver": "orthogonal_matching_pursuit",
+      "support": [2, 5, 10, 20, 40, 80, 140]
+    },
+    "LASSO": {
+      "solver": "l1_regression",
+      "alpha_scale": [1e-2, 1e-3, 1e-4, 1e-5, 1e-6]
+    },
+    "SR3": {
+      "solver": "sparse_relaxed_regularized_regression",
+      "threshold": [1e-4, 1e-3, 1e-2, 1e-1],
+      "iterations": 100,
+      "nu": 1.0,
+      "thresholder": "L0"
+    },
+    "STLSQ": {
+      "solver": "sequential_thresholded_least_squares",
+      "threshold": [1e-4, 1e-3, 1e-2, 1e-1],
+      "iterations": 100,
+      "ridge": 0.05
+    }
+  }
+}

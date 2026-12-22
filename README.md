@@ -1,8 +1,8 @@
 # DEDUCE
 
-DEDUCE (Deductive Equation Discovery Under Conservation and Equivariance) identifies governing equations from field observations together with exact conservation and symmetry constraints.
-
-This repository contains the DEDUCE engine, the four paper cases and the commands that generate their input fields, equation records and numerical summaries.
+DEDUCE, **Deductive Equation Discovery Under Conservation and Equivariance**,
+discovers governing equations from field observations while compiling exact
+conservation and symmetry constraints into the candidate space.
 
 ## Install
 
@@ -12,42 +12,79 @@ conda activate deduce
 python -m pip install -e .
 ```
 
-The full case commands run on the project Linux compute node. A compact smoke run uses the same field names and result schema:
+## Case workflows
 
-```bash
-python scripts/run_cases.py --case all --config configs/smoke.json --output runs/smoke
-pytest -q
-```
-
-Run a paper case with its frozen protocol:
+Scalar transport and variable-coefficient flux are generated directly with
+the repository environment:
 
 ```bash
 python scripts/run_cases.py --case transport --config configs/transport.json --output runs/transport
 python scripts/run_cases.py --case flux --config configs/flux.json --output runs/flux
-python scripts/run_cases.py --case compressible_flow --config configs/compressible_flow.json --output runs/compressible_flow
-python scripts/run_cases.py --case gravity --config configs/gravity.json --output runs/gravity
 ```
 
-Each run writes the generated fields, the selected equation terms, the protocol settings and machine-readable result summaries.
+The flux configuration contains the six prescribed-profile conditions at 0%
+and 1% noise. Each condition writes its own observation archive and metadata.
+
+The three-dimensional compressible-flow protocol uses JAX-Fluids and is
+restricted to `super-server`:
+
+```bash
+python cases/compressible_flow/generate_data.py \
+  --case cases/compressible_flow/configs/case48_a.json \
+  --numerical cases/compressible_flow/configs/numerical.json \
+  --output runs/compressible_flow/a48 --grid 48 --trajectory a
+```
+
+The numerical-relativity protocol uses the Einstein Toolkit and is also run
+on `super-server`:
+
+```bash
+python cases/gravity/generate_data.py \
+  --executable /path/to/cactus_dustsupp \
+  --parameter-file cases/gravity/configs/initial.par \
+  --output runs/gravity/initial --mpi 4
+```
+
+No generated field archives are stored in this repository. Every run writes a
+machine-readable record containing its configuration, output paths and solver
+metadata.
 
 ## Repository map
 
-- `src/deduce/`: exact constraint algebra, field generators and result utilities.
-- `cases/transport/`: scalar advection-diffusion case.
-- [`cases/flux/`](cases/flux/): three prescribed velocity profiles at 0% and 1% noise, with [results for each condition](manifests/results/flux_profiles.csv).
-- `cases/compressible_flow/`: three-dimensional compressible-flow case.
-- `cases/gravity/`: metric, matter and candidate-tensor case.
-- `baselines/`: method adapters and protocol metadata for the paper comparisons.
-- `configs/`: case and smoke settings.
-- `manifests/`: field schemas and compact source tables.
-- `scripts/`: case execution and package checks.
-- `tests/`: deterministic schema tests.
-- `docs/`: case descriptions and command reference.
+- `src/deduce/`: constraint algebra, canonical expression handling, sparse fitting and result records.
+- `cases/transport/`: scalar advection-diffusion generator.
+- `cases/flux/`: conservative variable-coefficient flux generator for the six paper conditions.
+- `cases/compressible_flow/`: JAX-Fluids configurations, field exporters and runner.
+- `cases/gravity/`: Einstein Toolkit parameter files and runner.
+- `baselines/`: open sparse-regression adapter and frozen comparison protocols.
+- `configs/`: transport and flux case configurations.
+- `manifests/`: field schemas and the paper's machine-readable result records.
+- `scripts/`: case and discovery entry points.
+- `tests/`: deterministic transport, flux and schema checks.
 
-## Citation
+## DEDUCE core
 
-Citation metadata is provided in `CITATION.cff`.
+`src/deduce/discovery.py` contains the constraint compiler, canonical
+expression cache and constrained sparse fitting used by the case workflows.
+The compiler solves \(A c=b\) by returning a particular solution and a basis
+for the null space. Sparse fitting then estimates the free coordinates from
+the field matrix.
+
+## Results in the manuscript
+
+The CSV files in `manifests/results/` record the values used in the paper:
+
+- `transport_summary.csv` and `flux_profiles.csv` cover scalar transport and variable-coefficient flux.
+- `compressible_flow_candidates.csv`, `compressible_flow_equations.csv`, `compressible_flow_scores.csv`, `compressible_flow_heldout.csv` and `compressible_flow_system.csv` cover the fluid candidate space and evaluations.
+- `gravity_selection.csv`, `gravity_convergence.csv` and `gravity_term_amplitudes.csv` cover gravity selection and convergence.
+- `method_summary.csv` collects the method-level summaries.
+
+## Tests
+
+```bash
+pytest -q
+```
 
 ## Supplementary films
 
-The three supplementary films are presented at [DEDUCE supplementary films](https://brianzhu1999.github.io/DEDUCE/). The page is deployed from `site/` by GitHub Pages.
+The three supplementary films are presented at [DEDUCE supplementary films](https://brianzhu1999.github.io/DEDUCE/).

@@ -1,0 +1,93 @@
+{
+  "general": {
+    "case_name": "ns_phase5_c_48",
+    "end_time": 0.24,
+    "save_path": "raw_phase5_c_48",
+    "save_dt": 0.004,
+    "end_step": 120
+  },
+  "domain": {
+    "x": {
+      "cells": 48,
+      "range": [
+        0,
+        6.283185307179586
+      ]
+    },
+    "y": {
+      "cells": 48,
+      "range": [
+        0,
+        6.283185307179586
+      ]
+    },
+    "z": {
+      "cells": 48,
+      "range": [
+        0,
+        6.283185307179586
+      ]
+    },
+    "decomposition": {
+      "split_x": 1,
+      "split_y": 1,
+      "split_z": 1
+    }
+  },
+  "boundary_conditions": {
+    "east": {
+      "type": "PERIODIC"
+    },
+    "west": {
+      "type": "PERIODIC"
+    },
+    "north": {
+      "type": "PERIODIC"
+    },
+    "south": {
+      "type": "PERIODIC"
+    },
+    "top": {
+      "type": "PERIODIC"
+    },
+    "bottom": {
+      "type": "PERIODIC"
+    }
+  },
+  "initial_condition": {
+    "rho": "lambda x,y,z: 1.0 + 0.075*jnp.cos(1*x - 1*z + 0.25) + 0.045*jnp.sin(1*y + 2*z - 0.35)",
+    "u": "lambda x,y,z: 0.0 + 0.06*jnp.cos(1*x + 1*y - 2*z + 0.3) + 0.08*jnp.sin(2*x + 1*y - 0.4) + 0.12*jnp.sin(1*x + 2*y + 1*z + 0.55) + 0.075*jnp.cos(1*x + 1*y - 0.65) + 0.07*jnp.cos(1*y - 2*z + 0.15)",
+    "v": "lambda x,y,z: 0.0 + 0.06*jnp.cos(1*x + 1*y - 2*z + 0.3) + 0.04*jnp.sin(2*x + 1*y - 0.4) - 0.06*jnp.sin(1*x + 2*y + 1*z + 0.55) - 0.075*jnp.cos(1*x + 1*y - 0.65) + 0.08*jnp.cos(1*y - 2*z + 0.15)",
+    "w": "lambda x,y,z: 0.0 - 0.12*jnp.cos(1*x + 1*y - 2*z + 0.3) + 0.11*jnp.cos(1*x + 1*y - 0.65) + 0.04*jnp.cos(1*y - 2*z + 0.15)",
+    "p": "lambda x,y,z: (1.0 + 0.075*jnp.cos(1*x - 1*z + 0.25) + 0.045*jnp.sin(1*y + 2*z - 0.35))*1.0*(1.0 + 0.1*jnp.sin(2*x + 1*y - 1*z - 0.2) + 0.065*jnp.cos(1*x - 2*y + 1*z + 0.45) + 0.04*jnp.sin(1*x + 1*y - 1*z + 0.75))"
+  },
+  "material_properties": {
+    "equation_of_state": {
+      "model": "IdealGas",
+      "specific_heat_ratio": 1.6666666666666667,
+      "specific_gas_constant": 1.0
+    },
+    "transport": {
+      "dynamic_viscosity": {
+        "model": "CUSTOM",
+        "value": 0.08
+      },
+      "bulk_viscosity": 0.0,
+      "thermal_conductivity": {
+        "model": "CUSTOM",
+        "value": 0.1
+      }
+    }
+  },
+  "output": {
+    "primitives": [
+      "density",
+      "velocity",
+      "pressure",
+      "temperature"
+    ],
+    "conservatives": [
+      "energy"
+    ]
+  }
+}
