@@ -29,7 +29,7 @@ The Einstein Toolkit runner must execute on `super-server`:
 python cases/gravity/generate_data.py \
   --executable /path/to/cactus_dustsupp \
   --parameter-file cases/gravity/configs/initial.par \
-  --output runs/gravity/initial --mpi 4
+  --output runs/gravity/initial --mpi 4 --launcher mpirun --cactus-level 3
 ```
 
 ## Constrained fitting

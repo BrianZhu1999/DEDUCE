@@ -16,8 +16,12 @@ def main() -> None:
                         help="cases/gravity/configs/initial.par or dust.par")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--mpi", type=int, default=1)
+    parser.add_argument("--launcher", default="mpirun")
+    parser.add_argument("--cactus-level", type=int, default=3)
     args = parser.parse_args()
-    print(run(args.executable, args.parameter_file, args.output, mpi=args.mpi))
+    print(run(args.executable, args.parameter_file, args.output,
+              mpi=args.mpi, launcher=args.launcher,
+              cactus_level=args.cactus_level))
 
 
 if __name__ == "__main__":

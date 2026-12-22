@@ -17,13 +17,14 @@ import sys
 import time
 
 
-def run(executable: Path, parameter_file: Path, output: Path, *, mpi: int = 1) -> dict:
+def run(executable: Path, parameter_file: Path, output: Path, *, mpi: int = 1,
+        launcher: str = "mpirun", cactus_level: int = 3) -> dict:
     if platform.node().lower() != "super-server":
         raise RuntimeError("The Einstein Toolkit evolution is restricted to super-server.")
     output.mkdir(parents=True, exist_ok=True)
     local_par = output / parameter_file.name
     local_par.write_text(parameter_file.read_text(encoding="utf-8"), encoding="utf-8")
-    command = [str(executable), "-L", str(mpi), local_par.name]
+    command = [launcher, "-np", str(mpi), str(executable), "-L", str(cactus_level), local_par.name]
     started = time.perf_counter()
     completed = subprocess.run(command, cwd=output, text=True, capture_output=True, check=True)
     record = {
@@ -48,8 +49,12 @@ def main() -> None:
     parser.add_argument("--parameter-file", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--mpi", type=int, default=1)
+    parser.add_argument("--launcher", default="mpirun")
+    parser.add_argument("--cactus-level", type=int, default=3)
     args = parser.parse_args()
-    print(json.dumps(run(args.executable, args.parameter_file, args.output, mpi=args.mpi), indent=2))
+    print(json.dumps(run(args.executable, args.parameter_file, args.output,
+                         mpi=args.mpi, launcher=args.launcher,
+                         cactus_level=args.cactus_level), indent=2))
 
 
 if __name__ == "__main__":
