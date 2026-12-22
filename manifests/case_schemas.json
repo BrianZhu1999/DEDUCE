@@ -1,12 +1,83 @@
 {
   "transport_and_flux": {
-    "transport": {"fields": ["u"], "equation": "u_t + v u_x = D u_xx"},
-    "flux": {"fields": ["u", "a"], "equation": "u_t + (a u)_x = D u_xx"}
+    "transport": {
+      "fields": [
+        "u",
+        "v"
+      ],
+      "coordinates": [
+        "x",
+        "t"
+      ],
+      "equation": "u_t + v u_x = D u_xx"
+    },
+    "flux": {
+      "fields": [
+        "u",
+        "a",
+        "clean"
+      ],
+      "coordinates": [
+        "x",
+        "t"
+      ],
+      "equation": "u_t + (a u)_x = D u_xx"
+    }
   },
   "compressible_flow": {
-    "compressible_flow": {"fields": ["rho", "u", "v", "w", "energy"], "equations": ["mass", "x momentum", "y momentum", "z momentum", "energy"]}
+    "compressible_flow": {
+      "fields": [
+        "rho",
+        "u",
+        "v",
+        "w",
+        "p",
+        "T",
+        "E"
+      ],
+      "axes": [
+        "t",
+        "x",
+        "y",
+        "z"
+      ],
+      "equations": [
+        "mass",
+        "x momentum",
+        "y momentum",
+        "z momentum",
+        "energy"
+      ]
+    }
   },
   "gravity": {
-    "gravity": {"fields": ["lapse", "dust_density"], "equations": ["Einstein field equation", "covariant conservation"]}
+    "gravity": {
+      "fields": [
+        "alp",
+        "rho",
+        "g",
+        "T_matter"
+      ],
+      "tensor_axes": [
+        "t",
+        "z",
+        "y",
+        "x",
+        "component"
+      ],
+      "equations": [
+        "Einstein field equation",
+        "covariant conservation"
+      ]
+    },
+    "analytical": {
+      "fields": [
+        "g",
+        "dg",
+        "ddg",
+        "T"
+      ],
+      "derivative_order": 2
+    }
   }
 }

@@ -1,5 +1,21 @@
 {
-  "seed": 20261221,
   "grid": {"nx": 64, "nt": 97, "t_max": 1.2},
-  "physics": {"speed": 1.0, "diffusivity": 0.05, "modes": [1, 2, 3], "amplitudes": [0.55, 0.22, 0.11]}
+  "fourier_modes": 5,
+  "uniform": {
+    "seed": 20261120,
+    "diffusivity": 0.05,
+    "speed": 1,
+    "noise": [0, 0.01, 0.05],
+    "repeats": 20,
+    "trials": [0, 21, 42]
+  },
+  "extended": {
+    "seed": 2027012104,
+    "recursive_seed": 202701212040,
+    "diffusivity": 0.08,
+    "speeds": [0.5, 1, 2],
+    "noise": [0, 0.01, 0.05, 0.1],
+    "repeats": 60,
+    "trials": [0, 61, 122, 180, 241, 302, 360, 421, 482, 540, 601, 662]
+  }
 }

@@ -1,0 +1,97 @@
+[
+  {
+    "id": 0,
+    "slot_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "orbit_size": 1,
+    "phase1_name": "O04"
+  },
+  {
+    "id": 1,
+    "slot_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "orbit_size": 2,
+    "phase1_name": "O03"
+  },
+  {
+    "id": 2,
+    "slot_pairs": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "orbit_size": 2,
+    "phase1_name": "O05"
+  },
+  {
+    "id": 3,
+    "slot_pairs": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "orbit_size": 8,
+    "phase1_name": "O02"
+  },
+  {
+    "id": 4,
+    "slot_pairs": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "orbit_size": 2,
+    "phase1_name": "O01"
+  }
+]

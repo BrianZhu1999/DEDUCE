@@ -13,14 +13,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_transport_shape(tmp_path):
-    meta = generate_transport(
-        {"grid": {"nx": 16, "nt": 9, "t_max": 0.2},
-         "physics": {"speed": 1, "diffusivity": 0.05, "modes": [1], "amplitudes": [0.5]}},
-        tmp_path,
-    )
-    assert meta["shape"] == [9, 16]
-    with np.load(tmp_path / "observations.npz") as archive:
-        assert archive["u"].shape == (9, 16)
+    config = json.loads((ROOT / "configs" / "transport.json").read_text(encoding="utf-8"))
+    cases = generate_transport(config, tmp_path)["conditions"]
+    assert len(cases) == 15
+    expected = {(0.05, 1, n) for n in [0, 0.01, 0.05]}
+    expected.update((0.08, v, n) for v in [0.5, 1, 2] for n in [0, 0.01, 0.05, 0.1])
+    assert {(row["diffusivity"], row["speed"], row["noise"]) for row in cases} == expected
+    for row in cases:
+        count = 7 if row["diffusivity"] == 0.05 else 9
+        assert row["train_groups"] + row["validation_groups"] == list(range(count))
+        with np.load(tmp_path / row["path"]) as archive:
+            assert set(archive.files) == {"u", "v", "x", "t"}
+            assert archive["u"].shape == archive["v"].shape == (count, 97, 64)
+            assert np.all(archive["v"] == row["speed"])
 
 
 def test_flux_schema(tmp_path):

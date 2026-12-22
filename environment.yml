@@ -2,12 +2,12 @@ name: deduce
 channels:
   - conda-forge
 dependencies:
-  - python=3.11
-  - numpy=1.26.*
-  - scipy=1.13.*
+  - python=3.12
+  - numpy=2.2.6
+  - scipy=1.16.0
   - pandas=2.2.*
   - h5py=3.*
   - pytest=8.*
   - pip
   - pip:
-      - -e .
+      - -e .[scalar]

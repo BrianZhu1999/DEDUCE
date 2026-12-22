@@ -1,9 +1,4 @@
-"""Run the published JAX-Fluids protocol and export equation-discovery fields.
-
-The solver itself is the released JAX-Fluids package. This entry keeps the
-paper's case JSON, numerical JSON and field export in one repository-relative
-workflow; it does not contain a second analytic field generator.
-"""
+"""Run JAX-Fluids and export the primitive fields and total energy."""
 
 from __future__ import annotations
 
@@ -11,6 +6,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import os
 import platform
 from pathlib import Path
 import sys
@@ -36,17 +32,24 @@ def _exporter(case_dir: Path, trajectory: str):
 
 
 def run(case_json: Path, numerical_json: Path, output: Path, grid: int, trajectory: str = "a") -> dict:
-    if platform.node().lower() != "super-server":
-        raise RuntimeError("The compressible-flow solver is restricted to super-server.")
+    os.environ.setdefault("JAX_PLATFORMS", "cpu")
+    os.environ["JAX_ENABLE_X64"] = "True"
     try:
         import jax
+        jax.config.update("jax_enable_x64", True)
         from jaxfluids import InitializationManager, InputManager, SimulationManager
     except ImportError as exc:
-        raise RuntimeError("Install JAX-Fluids in the super-server environment before running this case.") from exc
+        raise RuntimeError("Install JAX-Fluids in the solver environment.") from exc
 
+    if trajectory not in ("a", "b", "c") or grid not in (24, 48, 96):
+        raise ValueError("Choose trajectory a, b or c and grid 24, 48 or 96")
     output.mkdir(parents=True, exist_ok=True)
     case = json.loads(case_json.read_text(encoding="utf-8"))
     numerical = json.loads(numerical_json.read_text(encoding="utf-8"))
+    configs = Path(__file__).resolve().parent / "configs"
+    profile = "trajectory_b/case48.json" if trajectory == "b" else f"case{grid}_{trajectory}.json"
+    if case["initial_condition"] != json.loads((configs / profile).read_bytes())["initial_condition"]:
+        raise ValueError(f"The initial state for {trajectory} does not match {profile}")
     for axis in "xyz":
         case["domain"][axis]["cells"] = grid
     case["general"]["case_name"] = f"deduce_ns_{trajectory}_{grid}"
@@ -56,9 +59,6 @@ def run(case_json: Path, numerical_json: Path, output: Path, grid: int, trajecto
     local_case.write_text(json.dumps(case, indent=2) + "\n", encoding="utf-8")
     local_numerical.write_text(json.dumps(numerical, indent=2) + "\n", encoding="utf-8")
 
-    import os
-    os.environ["JAX_PLATFORMS"] = "cpu"
-    os.environ["JAX_ENABLE_X64"] = "True"
     start = time.perf_counter()
     inputs = InputManager(str(local_case), str(local_numerical))
     simulation = SimulationManager(inputs)
@@ -66,7 +66,7 @@ def run(case_json: Path, numerical_json: Path, output: Path, grid: int, trajecto
     run_record = {
         "grid": grid,
         "trajectory": trajectory,
-        "raw_path": str(simulation.output_writer.save_path_domain),
+        "raw_path": str(Path(simulation.output_writer.save_path_domain).resolve()),
         "host": platform.node(),
         "python": sys.version,
         "jax": jax.__version__,

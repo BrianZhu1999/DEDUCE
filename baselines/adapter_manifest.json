@@ -1,23 +1,49 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "records": {
     "scalar_transport": {
-      "entrypoint": "baselines/sparse_adapter.py",
-      "methods": ["PDE-FIND", "STLSQ", "OMP", "LASSO"],
+      "entrypoint": "baselines/transport_native.py",
+      "methods": [
+        "Weak-SINDy",
+        "E-WSINDy",
+        "SINDy-PI"
+      ],
       "protocol": "baselines/transport_protocol.json",
-      "input": "npz archive with x, t and u arrays",
-      "output": "JSON equation record"
+      "input": "transport data directory and condition"
+    },
+    "flux": {
+      "entrypoint": "baselines/transport_native.py",
+      "methods": [
+        "Weak-SINDy",
+        "E-WSINDy",
+        "SINDy-PI",
+        "PDE-FIND"
+      ],
+      "protocol": "baselines/transport_protocol.json",
+      "input": "flux data directory and condition"
     },
     "compressible_flow": {
-      "entrypoint": null,
-      "methods": ["PDE-FIND", "OMP", "LASSO", "SR3", "STLSQ"],
+      "entrypoint": "baselines/compressible_flow.py",
+      "methods": [
+        "PDE-FIND",
+        "OMP",
+        "LASSO",
+        "SR3",
+        "STLSQ"
+      ],
       "protocol": "baselines/compressible_flow_protocol.json",
-      "input": "paper field schema",
-      "output": "equation record"
+      "input": "flow analysis directory"
+    },
+    "external": {
+      "entrypoint": "baselines/external/run.py",
+      "methods": [
+        "WeakIdent",
+        "PIGP",
+        "SGA-PDE",
+        "DISCOVER",
+        "DeepMoD"
+      ],
+      "input": "case data directory, condition and method-specific upstream source"
     }
-  },
-  "protocol_sources": {
-    "transport": "frozen transport benchmark protocol",
-    "compressible_flow": "DEDUCE Methods, Regression baselines for compressible flow"
   }
 }

@@ -2,7 +2,7 @@
   "general": {
     "case_name": "ns_periodic_96",
     "end_time": 0.24,
-    "save_path": "raw48",
+    "save_path": "raw96",
     "save_dt": 0.004,
     "end_step": 120
   },

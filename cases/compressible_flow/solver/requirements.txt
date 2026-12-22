@@ -1,0 +1,15 @@
+numpy==2.2.6
+scipy==1.16.0
+h5py==3.12.1
+jax==0.4.38
+jaxlib==0.4.38
+flax==0.10.2
+optax==0.2.4
+gymnasium==1.2.1
+gitpython==3.1.50
+matplotlib==3.10.0
+chex==0.1.90
+orbax-checkpoint==0.11.5
+tensorstore==0.1.87
+ml-dtypes==0.5.1
+jaxfluids @ https://github.com/tumaer/JAXFLUIDS/archive/819edcd2f496e1719d1f7db751d06b9fd9a1f3cc.tar.gz

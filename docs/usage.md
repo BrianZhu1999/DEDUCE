@@ -1,40 +1,48 @@
-# Usage
+# Case studies
 
-## Transport and flux
+Run commands from the repository root. The [default environment](../environment.yml) includes the scalar and gravitational analyses.
+
+## Scalar transport
 
 ```bash
-python scripts/run_cases.py --case transport --config configs/transport.json --output runs/transport
-python scripts/run_cases.py --case flux --config configs/flux.json --output runs/flux
+python scripts/run_cases.py --case all --output runs
+python cases/transport/discover.py --data runs/transport --condition s60_000 --output runs/transport_fit
+python cases/flux/discover.py --data runs/flux --condition flux1399 --output runs/flux_fit
+python cases/transport/trial.py --protocol fixed --trial 0 --output runs/fixed
+python cases/transport/trial.py --protocol recursive --trial 0 --output runs/recursive
 ```
 
-The flux run creates six condition directories. Each directory contains
-`observations.npz`, `metadata.json` and the run record.
+The generator creates one observation archive per condition and a metadata file in each case directory. The independent trial series use indices 0 through 719. See [transport](../cases/transport/), [flux](../cases/flux/) and [comparison methods](../baselines/).
 
 ## Compressible flow
 
-The JAX-Fluids runner must execute on `super-server`:
+The [flow guide](../cases/compressible_flow/) describes the JAX-Fluids installation and data export. After exporting the fields, activate the flow analysis environment:
 
 ```bash
-python cases/compressible_flow/generate_data.py \
-  --case cases/compressible_flow/configs/case48_a.json \
-  --numerical cases/compressible_flow/configs/numerical.json \
-  --output runs/compressible_flow/a48 --grid 48 --trajectory a
+conda create -n deduce-flow python=3.12 pip
+conda activate deduce-flow
+python -m pip install -e ".[flow,test]"
+python cases/compressible_flow/discover.py --fields runs/flow/fields --output runs/flow/analysis
+python baselines/compressible_flow.py --analysis runs/flow/analysis --output runs/flow/regression
 ```
 
 ## Gravitation
 
-The Einstein Toolkit runner must execute on `super-server`:
+Use a fresh output directory for the exact chart calculation.
 
 ```bash
-python cases/gravity/generate_data.py \
-  --executable /path/to/cactus_dustsupp \
-  --parameter-file cases/gravity/configs/initial.par \
-  --output runs/gravity/initial --mpi 4 --launcher mpirun --cactus-level 3
+python cases/analytical_gravity/discover.py --output runs/charts
+python cases/analytical_gravity/fourth_order.py --output runs/analytical.json
+python cases/gravity/discover.py --output runs/gravity
 ```
 
-## Constrained fitting
+The first two commands use [analytical spacetimes](../cases/analytical_gravity/). The last uses the numerical design matrices. The [numerical relativity guide](../cases/gravity/) describes the initial data, evolution, field assembly and matrix construction.
 
-`deduce.discovery.ConstraintCompiler` accepts a constraint matrix `A` and
-right-hand side `b`, and returns a particular solution and a null-space basis.
-`fit_sparse` then estimates coefficients in that constrained space from a
-feature matrix and measured derivative vector.
+## Fitting a feature matrix
+
+Store the sample-by-feature matrix `X` and a single target vector `y` in a NumPy archive. The optional pair `A`, `b` imposes the coefficient constraints $Ac=b$. The explicit solver refits the retained columns after thresholding. For a homogeneous equation, use `--implicit` with `X` and optional homogeneous constraints. Each row of the returned basis is a unit vector.
+
+```bash
+python scripts/run_discovery.py --features explicit.npz --output runs/fit.json
+python scripts/run_discovery.py --features implicit.npz --implicit --output runs/relations.json
+```

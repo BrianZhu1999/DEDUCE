@@ -32,5 +32,11 @@ def fields(label,n):
     coords=np.meshgrid(axis,axis,axis,indexing='ij',sparse=True)
     if label.upper()=='C':
         return c_at(*coords)
-    from archive_ab import initial
-    return {k:np.broadcast_to(a,(n,n,n)) for k,a in initial(label.upper(),*coords).items()}
+    if label.upper() not in ("A", "B"):
+        raise ValueError("Expected flow A, B or C")
+    if __package__:
+        from . import export_fields_a, export_fields_b
+    else:
+        import export_fields_a, export_fields_b
+    module = export_fields_a if label.upper() == "A" else export_fields_b
+    return {k: np.broadcast_to(v, (n, n, n)) for k, v in module.initial(*coords).items()}

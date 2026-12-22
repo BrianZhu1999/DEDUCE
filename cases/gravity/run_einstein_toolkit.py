@@ -1,61 +1,60 @@
-"""Run the Einstein Toolkit parameter files used by the gravity protocol.
+"""Run a Cactus stage and index its spatial fields."""
 
-The executable is supplied by the Einstein Toolkit installation on
-``super-server``. Parameter files and the output directory remain in the
-repository workflow so that the numerical-relativity case uses the same
-initial-data and evolution settings as the paper.
-"""
-
-from __future__ import annotations
-
-import argparse
 import json
-import platform
+import os
 from pathlib import Path
 import subprocess
-import sys
-import time
+
+from carpet import collect
+from initial import pack, file_sha
 
 
-def run(executable: Path, parameter_file: Path, output: Path, *, mpi: int = 1,
-        launcher: str = "mpirun", cactus_level: int = 3) -> dict:
-    if platform.node().lower() != "super-server":
-        raise RuntimeError("The Einstein Toolkit evolution is restricted to super-server.")
-    output.mkdir(parents=True, exist_ok=True)
-    local_par = output / parameter_file.name
-    local_par.write_text(parameter_file.read_text(encoding="utf-8"), encoding="utf-8")
-    command = [launcher, "-np", str(mpi), str(executable), "-L", str(cactus_level), local_par.name]
-    started = time.perf_counter()
-    completed = subprocess.run(command, cwd=output, text=True, capture_output=True, check=True)
+def run(executable: Path, grid: int, output: Path, *, corrected=None, launcher="mpirun"):
+    executable = executable.resolve(strict=True)
+    stage = "initial" if corrected is None else "dust"
+    params = Path(__file__).resolve().parent / "configs"
+    if grid != 128:
+        params = params / f"n{grid}"
+    source = params / f"{stage}.par"
+    output = output.resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    parameter_file = output / source.name
+    parameter_file.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
+    steps = 0
+    if corrected is not None:
+        pack(corrected, output, grid)
+        steps = 5 * grid // 16
+    if f"Cactus::cctk_itlast = {steps}" not in parameter_file.read_text().splitlines():
+        raise ValueError(f"Unexpected duration in {source.name}")
+    work = output / "tmp"
+    work.mkdir()
+    env = dict(
+        os.environ,
+        TMPDIR=str(work),
+        OPENBLAS_NUM_THREADS="1",
+        OMP_NUM_THREADS="1",
+        CACTUS_NUM_THREADS="1",
+        CACTUS_NUM_PROCS="4",
+    )
+    command = [launcher, "-np", "4", str(executable), "-L", "3", parameter_file.name]
+    with (output / "solver.log").open("x") as log:
+        subprocess.run(
+            command,
+            cwd=output,
+            env=env,
+            check=True,
+            stdin=subprocess.DEVNULL,
+            stdout=log,
+            stderr=subprocess.STDOUT,
+        )
     record = {
-        "executable": str(executable),
-        "parameter_file": str(parameter_file),
-        "output": str(output),
-        "mpi_processes": mpi,
         "command": command,
-        "host": platform.node(),
-        "python": sys.version,
-        "wall_seconds": time.perf_counter() - started,
-        "stdout_tail": completed.stdout[-4000:],
-        "stderr_tail": completed.stderr[-4000:],
+        "grid": grid,
+        "steps": steps,
+        "solver": file_sha(executable),
+        "parameters": file_sha(parameter_file),
     }
+    if corrected is not None:
+        record["initial_data"] = file_sha(output / "initial.bin")
     (output / "run.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
-    return record
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--executable", type=Path, required=True)
-    parser.add_argument("--parameter-file", type=Path, required=True)
-    parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--mpi", type=int, default=1)
-    parser.add_argument("--launcher", default="mpirun")
-    parser.add_argument("--cactus-level", type=int, default=3)
-    args = parser.parse_args()
-    print(json.dumps(run(args.executable, args.parameter_file, args.output,
-                         mpi=args.mpi, launcher=args.launcher,
-                         cactus_level=args.cactus_level), indent=2))
-
-
-if __name__ == "__main__":
-    main()
+    return collect(output, grid, steps + 1)

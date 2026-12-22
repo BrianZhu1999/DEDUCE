@@ -1,90 +1,37 @@
 # DEDUCE
 
-DEDUCE, **Deductive Equation Discovery Under Conservation and Equivariance**,
-discovers governing equations from field observations while compiling exact
-conservation and symmetry constraints into the candidate space.
+**Deductive Equation Discovery Under Conservation and Equivariance**
 
-## Install
+DEDUCE uses conservation laws and symmetries to constrain whole equations before fitting their coefficients to field observations.
+
+[Supplementary movies](https://brianzhu1999.github.io/DEDUCE/) · [Case studies](docs/usage.md) · [Numerical results](manifests/results/)
+
+## Getting started
+
+Run the commands below from the repository root on Linux with Python 3.12.
+For scalar transport and gravity:
 
 ```bash
 conda env create -f environment.yml
 conda activate deduce
-python -m pip install -e .
+python scripts/run_cases.py --case all --output runs
+python cases/transport/discover.py --data runs/transport --condition s60_000 --output runs/recovered
+python cases/flux/discover.py --data runs/flux --condition flux1399 --output runs/recovered
 ```
 
-## Case workflows
+At a single speed, a constant drift and a velocity-dependent flux give the same observations. Compare the first fit with an unconstrained search by adding `--unconstrained` and choosing a separate output directory.
 
-Scalar transport and variable-coefficient flux are generated directly with
-the repository environment:
+## Case studies
 
-```bash
-python scripts/run_cases.py --case transport --config configs/transport.json --output runs/transport
-python scripts/run_cases.py --case flux --config configs/flux.json --output runs/flux
-```
+- [Uniform transport](cases/transport/): change the reference frame to determine how the flux depends on velocity.
+- [Prescribed velocity profiles](cases/flux/): constrain advection and compression to form a single conservative flux.
+- [Compressible flow](cases/compressible_flow/): fit five coupled balances on one flow, select equations on a second flow across resolutions and evaluate them on a third. This case uses a separate [flow environment](docs/usage.md#compressible-flow).
+- [Analytical spacetimes](cases/analytical_gravity/): identify covariant, conserved equations and use a charged black hole to distinguish theories of gravity.
+- [Numerical relativity](cases/gravity/): compare tensor equations across grids and test whether removing a term changes the residual beyond the discretization error.
 
-The flux configuration contains the six prescribed-profile conditions at 0%
-and 1% noise. Each condition writes its own observation archive and metadata.
+## Working with observations
 
-The three-dimensional compressible-flow protocol uses JAX-Fluids and is
-restricted to `super-server`:
+[Comparison methods](baselines/) and [matrix-based fits](docs/usage.md#fitting-a-feature-matrix) take observations or numerical design matrices as inputs.
+The [result files](manifests/results/) give the recovered terms, coefficients and errors for the case studies.
 
-```bash
-python cases/compressible_flow/generate_data.py \
-  --case cases/compressible_flow/configs/case48_a.json \
-  --numerical cases/compressible_flow/configs/numerical.json \
-  --output runs/compressible_flow/a48 --grid 48 --trajectory a
-```
-
-The numerical-relativity protocol uses the Einstein Toolkit and is also run
-on `super-server`:
-
-```bash
-python cases/gravity/generate_data.py \
-  --executable /path/to/cactus_dustsupp \
-  --parameter-file cases/gravity/configs/initial.par \
-  --output runs/gravity/initial --mpi 4 --launcher mpirun --cactus-level 3
-```
-
-No generated field archives are stored in this repository. Every run writes a
-machine-readable record containing its configuration, output paths and solver
-metadata.
-
-## Repository map
-
-- `src/deduce/`: constraint algebra, canonical expression handling, sparse fitting and result records.
-- `cases/transport/`: scalar advection-diffusion generator.
-- `cases/flux/`: conservative variable-coefficient flux generator for the six paper conditions.
-- `cases/compressible_flow/`: JAX-Fluids configurations, field exporters and runner.
-- `cases/gravity/`: Einstein Toolkit parameter files and runner.
-- `baselines/`: open sparse-regression adapter and frozen comparison protocols.
-- `configs/`: transport and flux case configurations.
-- `manifests/`: field schemas and the paper's machine-readable result records.
-- `scripts/`: case and discovery entry points.
-- `tests/`: deterministic transport, flux and schema checks.
-
-## DEDUCE core
-
-`src/deduce/discovery.py` contains the constraint compiler, canonical
-expression cache and constrained sparse fitting used by the case workflows.
-The compiler solves \(A c=b\) by returning a particular solution and a basis
-for the null space. Sparse fitting then estimates the free coordinates from
-the field matrix.
-
-## Results in the manuscript
-
-The CSV files in `manifests/results/` record the values used in the paper:
-
-- `transport_summary.csv` and `flux_profiles.csv` cover scalar transport and variable-coefficient flux.
-- `compressible_flow_candidates.csv`, `compressible_flow_equations.csv`, `compressible_flow_scores.csv`, `compressible_flow_heldout.csv` and `compressible_flow_system.csv` cover the fluid candidate space and evaluations.
-- `gravity_selection.csv`, `gravity_convergence.csv` and `gravity_term_amplitudes.csv` cover gravity selection and convergence.
-- `method_summary.csv` collects the method-level summaries.
-
-## Tests
-
-```bash
-pytest -q
-```
-
-## Supplementary films
-
-The three supplementary films are presented at [DEDUCE supplementary films](https://brianzhu1999.github.io/DEDUCE/).
+Run the tests in the active environment with `python -m pytest -q`.

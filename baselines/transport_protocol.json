@@ -1,29 +1,29 @@
 {
-  "case": "scalar_transport",
-  "feature_library": ["u_x", "u_xx"],
-  "selection": "normalized residual plus 1e-6 times active-term count",
-  "source_protocol": "frozen transport benchmark protocol",
-  "methods": {
-    "PDE-FIND": {
-      "solver": "sequential_threshold_ridge",
-      "ridge": [1e-8, 1e-5, 1e-2],
-      "threshold": [1e-5, 1e-4, 1e-3, 3e-3, 1e-2, 3e-2, 1e-1, 2e-1, 4e-1, 7e-1],
-      "iterations": 10
-    },
-    "STLSQ": {
-      "solver": "sequential_threshold_least_squares",
-      "ridge": [0.0, 0.05],
-      "threshold": [1e-3, 1e-2, 1e-1, 1.0],
-      "iterations": 100
-    },
-    "OMP": {
-      "solver": "orthogonal_matching_pursuit",
-      "support": [1, 2]
-    },
-    "LASSO": {
-      "solver": "coordinate_descent_l1",
-      "alpha": [1e-8, 1e-5, 1e-2],
-      "iterations": 5000
-    }
-  }
+  "selection_penalty_per_term": 1e-6,
+  "fit_seed": 0,
+  "validation_seed": 5000,
+  "trajectory_seed_stride": 53,
+  "explicit": {
+    "ridge": [1e-8, 1e-5, 1e-2],
+    "threshold": [1e-5, 1e-4, 1e-3, 3e-3, 1e-2, 3e-2, 0.1, 0.2, 0.4, 0.7],
+    "max_iterations": 30
+  },
+  "weak": {
+    "windows": 500,
+    "half_width_fraction": 0.2,
+    "polynomial_power": 8,
+    "derivative_order": 4
+  },
+  "E-WSINDy": {
+    "ensemble_size": 100,
+    "library_fraction": 0.6,
+    "library_frequency": 0.4,
+    "bootstrap_frequency": 0.6
+  },
+  "SINDy-PI": {
+    "threshold": [1e-7, 1e-6, 1e-5, 1e-4, 1e-3, 1e-2, 0.05],
+    "tolerance": 1e-8,
+    "max_iterations": 10000
+  },
+  "seconds": {"transport": 25, "flux": 120, "flux_SINDy-PI": 180}
 }

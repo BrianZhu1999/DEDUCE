@@ -1,25 +1,12 @@
+"""Dense constrained fits for explicit and homogeneous field equations."""
 from __future__ import annotations
 
-import ast
-import hashlib
 import json
-import os
-import platform
-import subprocess
 import time
 from dataclasses import dataclass
-from pathlib import Path
 from typing import Any
 
 import numpy as np
-
-
-def sha256(path: Path) -> str:
-    h = hashlib.sha256()
-    with Path(path).open("rb") as f:
-        for block in iter(lambda: f.read(1024 * 1024), b""):
-            h.update(block)
-    return h.hexdigest()
 
 
 class SharedExpressionCache:
@@ -49,6 +36,17 @@ class SharedExpressionCache:
         return self._features[key]
 
 
+def _array(x, name, ndim):
+    if np.iscomplexobj(x):
+        raise ValueError(f"{name} must be real")
+    a = np.asarray(x, dtype=float)
+    if ndim == 1 and a.ndim == 2 and a.shape[1] == 1:
+        a = a[:, 0]
+    if a.ndim != ndim or not np.isfinite(a).all():
+        raise ValueError(f"{name} must be a finite {ndim}-dimensional array")
+    return a
+
+
 @dataclass
 class ConstraintResult:
     rank: int
@@ -56,31 +54,40 @@ class ConstraintResult:
     particular: np.ndarray
     nullspace: np.ndarray
     residual: float
+    matrix: np.ndarray
+    target: np.ndarray
+    rtol: float
+
+    def check(self, coefficients):
+        error = self.matrix @ coefficients - self.target
+        scale = abs(self.matrix) @ abs(coefficients) + abs(self.target)
+        # Allow for cancellation in zero rows of an otherwise nonzero solution.
+        roundoff = 32 * np.finfo(float).eps * (
+            np.linalg.norm(self.matrix, axis=1) * np.linalg.norm(coefficients)
+        )
+        if np.any(abs(error) > self.rtol * scale + roundoff):
+            raise ValueError("inconsistent or unresolved affine constraints")
+        return float(np.linalg.norm(error) / max(1.0, np.linalg.norm(self.target)))
 
 
 class ConstraintCompiler:
     def compile(self, A: np.ndarray, d: np.ndarray, rtol: float = 1e-10) -> ConstraintResult:
-        A = np.asarray(A, dtype=float)
-        d = np.asarray(d, dtype=float).reshape(-1)
-        if A.ndim != 2 or A.shape[0] != d.size:
-            raise ValueError("constraint dimensions do not match")
-        u, s, vh = np.linalg.svd(A, full_matrices=True)
-        rank = int(np.sum(s > (s[0] * rtol if s.size else 0.0)))
-        b0 = np.linalg.lstsq(A, d, rcond=rtol)[0]
-        N = vh[rank:].T.copy()
-        residual = float(np.linalg.norm(A @ b0 - d) / max(1.0, np.linalg.norm(d)))
-        return ConstraintResult(rank, int(N.shape[1]), b0, N, residual)
+        A = _array(A, "A", 2).copy()
+        d = _array(d, "b", 1).copy()
+        if A.shape[0] != d.size or not 0 < rtol < 1:
+            raise ValueError("check constraint dimensions and tolerance")
+        # Only wide systems require the full right singular basis.
+        u, s, vh = np.linalg.svd(A, full_matrices=A.shape[0] < A.shape[1])
+        rank = int(np.sum(s > s[0] * rtol)) if s.size else 0
+        particular = vh[:rank].T @ ((u[:, :rank].T @ d) / s[:rank])
+        nullspace = vh[rank:].T.copy()
+        result = ConstraintResult(rank, nullspace.shape[1], particular, nullspace,
+                                  0.0, A, d, rtol)
+        result.residual = result.check(particular)
+        return result
 
-    def solve(self, X: np.ndarray, y: np.ndarray, result: ConstraintResult, threshold: float = 0.0):
-        if result.null_dim:
-            c = np.linalg.lstsq(X @ result.nullspace, y - X @ result.particular, rcond=None)[0]
-            b = result.particular + result.nullspace @ c
-        else:
-            b = result.particular.copy()
-        if threshold > 0:
-            scale = max(1.0, float(np.max(np.abs(b))))
-            b[np.abs(b) < threshold * scale] = 0.0
-        return b
+    def solve(self, X, y, result, threshold=0.0):
+        return fit_sparse(X, y, threshold, result)[0]
 
 
 def prescreen(expressions, cache: SharedExpressionCache):
@@ -93,54 +100,69 @@ def prescreen(expressions, cache: SharedExpressionCache):
                         "seconds": time.perf_counter() - t0}
 
 
-def fit_sparse(X, y, threshold=1e-8, constraints=None):
-    t0 = time.perf_counter()
+def _fit(X, y, constraints):
     if constraints is None:
-        coef = np.linalg.lstsq(X, y, rcond=None)[0]
+        return np.linalg.lstsq(X, y, rcond=None)[0]
+    c = constraints.particular
+    if not constraints.null_dim:
+        return c.copy()
+    K = constraints.nullspace
+    return c + K @ np.linalg.lstsq(X @ K, y - X @ c, rcond=None)[0]
+
+
+def fit_sparse(X, y, threshold=1e-8, constraints=None):
+    """Fit an explicit equation and refit on the proposed sparse support."""
+    t0 = time.perf_counter()
+    X, y = _array(X, "X", 2), _array(y, "y", 1)
+    if not min(X.shape) or X.shape[0] != y.size:
+        raise ValueError("X and y must have the same nonzero sample count")
+    if not np.isfinite(threshold) or threshold < 0:
+        raise ValueError("threshold must be finite and nonnegative")
+    if constraints is not None and X.shape[1] != constraints.matrix.shape[1]:
+        raise ValueError("X and A must have the same number of columns")
+    coef = _fit(X, y, constraints)
+    keep = abs(coef) >= threshold * max(1.0, np.max(abs(coef)))
+    if not keep.all():
+        reduced = None
+        if constraints is not None:
+            try:
+                reduced = ConstraintCompiler().compile(
+                    constraints.matrix[:, keep], constraints.target, constraints.rtol
+                )
+            except ValueError:
+                # The excluded terms are needed to satisfy the physical constraints.
+                keep[:] = True
+        if not keep.all():
+            coef = np.zeros(X.shape[1])
+            coef[keep] = _fit(X[:, keep], y, reduced)
+    violation = None if constraints is None else constraints.check(coef)
+    return coef, {"fit_seconds": time.perf_counter() - t0,
+                  "residual": float(np.linalg.norm(X @ coef - y) / (np.linalg.norm(y) or 1.0)),
+                  "constraint_residual": violation, "nonzero": int(np.count_nonzero(coef))}
+
+
+def fit_implicit(X, constraints=None, rtol=1e-10):
+    """Return the minimizing subspace for homogeneous equations, up to scale."""
+    X = _array(X, "X", 2)
+    if not min(X.shape) or not 0 < rtol < 1:
+        raise ValueError("expected nonempty X and 0 < rtol < 1")
+    if constraints is not None:
+        if np.any(constraints.target) or constraints.matrix.shape[1] != X.shape[1]:
+            raise ValueError("implicit equations require matching homogeneous constraints")
+        if not constraints.null_dim:
+            raise ValueError("only the zero vector satisfies the constraints")
+        Z = X @ constraints.nullspace
     else:
-        coef = ConstraintCompiler().solve(X, y, constraints, threshold=0.0)
-    scale = max(1.0, float(np.max(np.abs(coef))))
-    sparse = coef.copy()
-    sparse[np.abs(sparse) < threshold * scale] = 0.0
-    return sparse, {"fit_seconds": time.perf_counter() - t0,
-                    "residual": float(np.linalg.norm(X @ sparse - y) / max(1.0, np.linalg.norm(y))),
-                    "nonzero": int(np.count_nonzero(sparse))}
-
-
-def device_inventory():
-    try:
-        import torch
-        gpus = [{"index": i, "name": torch.cuda.get_device_name(i),
-                 "memory_total": int(torch.cuda.get_device_properties(i).total_memory)}
-                for i in range(torch.cuda.device_count())]
-    except Exception:
-        gpus = []
-    return {"hostname": platform.node(), "cpu_threads": os.cpu_count(),
-            "gpu_count": len(gpus), "gpus": gpus,
-            "cuda_visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES")}
-
-
-def json_rows(path: Path):
-    with Path(path).open(encoding="utf-8") as f:
-        return json.load(f)
-
-
-def read_csv(path: Path):
-    import csv
-    with Path(path).open(encoding="utf-8-sig", newline="") as f:
-        return list(csv.DictReader(f))
-
-
-def gpu_probe(device_count: int):
-    """Measure the actual shared-core dispatch overhead, never call this a solver speedup."""
-    import concurrent.futures
-    def one(i):
-        t = time.perf_counter()
-        x = np.linspace(0, 1, 250000, dtype=float)
-        _ = np.sin(x).dot(np.cos(x))
-        return time.perf_counter() - t
-    t = time.perf_counter()
-    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, device_count)) as ex:
-        vals = list(ex.map(one, range(max(1, device_count))))
-    return {"workers": max(1, device_count), "wall_seconds": time.perf_counter() - t,
-            "worker_seconds": vals}
+        Z = X
+    _, singular, vh = np.linalg.svd(Z, full_matrices=Z.shape[0] < Z.shape[1])
+    spectrum = np.pad(singular, (0, Z.shape[1] - singular.size))
+    basis = vh[spectrum <= spectrum[-1] + rtol * spectrum[0]]
+    if constraints is not None:
+        basis = basis @ constraints.nullspace.T
+    # Fix an orientation for each unit vector without choosing among tied directions.
+    signs = np.sign(basis[np.arange(len(basis)), np.argmax(abs(basis), axis=1)])
+    basis = basis * signs[:, None]
+    violation = None if constraints is None else max(map(constraints.check, basis))
+    return basis, {"dimension": len(basis), "minimum_singular_value": float(spectrum[-1]),
+                   "residual_norms": np.linalg.norm(X @ basis.T, axis=0).tolist(),
+                   "constraint_residual": violation}

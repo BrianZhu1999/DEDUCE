@@ -7,7 +7,7 @@
   "evaluation_flow": "C",
   "selection": {
     "criterion": "L_s - L_s_star <= D_s + D_s_star",
-    "tie_break": ["expanded_term_count", "validation_residual", "hyperparameter_order"]
+    "tie_break": ["expanded_term_count", "validation_residual", "hyperparameter_value"]
   },
   "methods": {
     "PDE-FIND": {

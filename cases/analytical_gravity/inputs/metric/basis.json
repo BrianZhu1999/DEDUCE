@@ -1,0 +1,411 @@
+{
+  "operators": [
+    {
+      "id": "O01",
+      "family": "D2",
+      "trace": false,
+      "free": [
+        0,
+        1
+      ],
+      "pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g_{ij,ab})"
+    },
+    {
+      "id": "O02",
+      "family": "D2",
+      "trace": false,
+      "free": [
+        0,
+        2
+      ],
+      "pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g_{ia,jb})"
+    },
+    {
+      "id": "O03",
+      "family": "D2",
+      "trace": false,
+      "free": [
+        2,
+        3
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g_{ab,ij})"
+    },
+    {
+      "id": "O04",
+      "family": "D2",
+      "trace": true,
+      "free": [],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "expression": "g_{ij} g^{ab} g^{cd} g_{ab,cd}"
+    },
+    {
+      "id": "O05",
+      "family": "D2",
+      "trace": true,
+      "free": [],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "expression": "g_{ij} g^{ab} g^{cd} g_{ac,bd}"
+    },
+    {
+      "id": "O06",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        1
+      ],
+      "pairs": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ij,a} g_{bc,d})"
+    },
+    {
+      "id": "O07",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        1
+      ],
+      "pairs": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ij,a} g_{cd,b})"
+    },
+    {
+      "id": "O08",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        2
+      ],
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ia,j} g_{bc,d})"
+    },
+    {
+      "id": "O09",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        2
+      ],
+      "pairs": [
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ia,j} g_{cd,b})"
+    },
+    {
+      "id": "O10",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        3
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ia,b} g_{jc,d})"
+    },
+    {
+      "id": "O11",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        3
+      ],
+      "pairs": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ia,c} g_{jb,d})"
+    },
+    {
+      "id": "O12",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        3
+      ],
+      "pairs": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ia,c} g_{jd,b})"
+    },
+    {
+      "id": "O13",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        5
+      ],
+      "pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ia,b} g_{cd,j})"
+    },
+    {
+      "id": "O14",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        0,
+        5
+      ],
+      "pairs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ia,c} g_{bd,j})"
+    },
+    {
+      "id": "O15",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        2,
+        5
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ab,i} g_{cd,j})"
+    },
+    {
+      "id": "O16",
+      "family": "D1D1",
+      "trace": false,
+      "free": [
+        2,
+        5
+      ],
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "expression": "Sym_{ij}(g^{ab} g^{cd} g_{ac,i} g_{bd,j})"
+    },
+    {
+      "id": "O17",
+      "family": "D1D1",
+      "trace": true,
+      "free": [],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "expression": "g_{ij} g^{ab} g^{cd} g^{ef} g_{ab,c} g_{de,f}"
+    },
+    {
+      "id": "O18",
+      "family": "D1D1",
+      "trace": true,
+      "free": [],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "expression": "g_{ij} g^{ab} g^{cd} g^{ef} g_{ab,c} g_{ef,d}"
+    },
+    {
+      "id": "O19",
+      "family": "D1D1",
+      "trace": true,
+      "free": [],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "expression": "g_{ij} g^{ab} g^{cd} g^{ef} g_{ac,b} g_{de,f}"
+    },
+    {
+      "id": "O20",
+      "family": "D1D1",
+      "trace": true,
+      "free": [],
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "expression": "g_{ij} g^{ab} g^{cd} g^{ef} g_{ac,e} g_{bd,f}"
+    },
+    {
+      "id": "O21",
+      "family": "D1D1",
+      "trace": true,
+      "free": [],
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "expression": "g_{ij} g^{ab} g^{cd} g^{ef} g_{ac,e} g_{bf,d}"
+    }
+  ]
+}

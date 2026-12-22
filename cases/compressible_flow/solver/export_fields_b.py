@@ -30,8 +30,7 @@ def convert(directory, n):
     t = []
     with h5py.File(temp, "w") as f:
         f.attrs.update(dict(mu=.08, kappa=.10, gamma=5/3, R=1., bulk_viscosity=0., periodic=True,
-                            domain_length=2*np.pi, grid=n, axis_order="t,x,y,z", solver="JAX-Fluids",
-                            solver_commit="819edcd2f496e1719d1f7db751d06b9fd9a1f3cc"))
+                            domain_length=2*np.pi, grid=n, axis_order="t,x,y,z", solver="JAX-Fluids", trajectory="b"))
         for k in NAMES:
             f.create_dataset(k, (61,n,n,n), dtype="f8", chunks=(1,n,n,n), compression="lzf", shuffle=True)
         for j, path in enumerate(paths):
@@ -65,7 +64,10 @@ def convert(directory, n):
     temp.replace(final)
     mean_cons = np.asarray(checks)
     with open(final,"rb") as inp:
-        digest = hashlib.file_digest(inp,"sha256").hexdigest()
+        h = hashlib.sha256()
+        for chunk in iter(lambda: inp.read(1024 * 1024), b""):
+            h.update(chunk)
+        digest = h.hexdigest()
     receipt = dict(solver=run, shape=[61,n,n,n], time_start=t[0], time_end=t[-1],
                    max_time_deviation=float(max(abs(np.asarray(t) - .004*np.arange(61)))),
                    first_frame_max_abs_error=errors, extrema=extrema, fields_sha256=digest,
@@ -77,7 +79,7 @@ def convert(directory, n):
 
 if __name__ == "__main__":
     parser=argparse.ArgumentParser()
-    parser.add_argument("grid", choices=(24,48), type=int)
+    parser.add_argument("grid", choices=(24,48,96), type=int)
     parser.add_argument("--directory", default=".")
     args=parser.parse_args()
     convert(Path(args.directory).resolve(), args.grid)

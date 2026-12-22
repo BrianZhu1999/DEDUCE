@@ -1,0 +1,976 @@
+{
+  "history_dev": [
+    {
+      "id": "sds-training-00",
+      "system": "sds",
+      "point": [
+        "-7/9",
+        "17/5",
+        "-13/17",
+        "-9/13"
+      ]
+    },
+    {
+      "id": "sds-training-01",
+      "system": "sds",
+      "point": [
+        "-2/3",
+        "18/5",
+        "-11/17",
+        "-2/13"
+      ]
+    },
+    {
+      "id": "sds-training-02",
+      "system": "sds",
+      "point": [
+        "-5/9",
+        "19/5",
+        "-9/17",
+        "5/13"
+      ]
+    },
+    {
+      "id": "sds-training-03",
+      "system": "sds",
+      "point": [
+        "-4/9",
+        "4",
+        "-7/17",
+        "12/13"
+      ]
+    },
+    {
+      "id": "sds-training-04",
+      "system": "sds",
+      "point": [
+        "-1/3",
+        "21/5",
+        "-5/17",
+        "-4/13"
+      ]
+    },
+    {
+      "id": "sds-training-05",
+      "system": "sds",
+      "point": [
+        "-2/9",
+        "22/5",
+        "-3/17",
+        "3/13"
+      ]
+    },
+    {
+      "id": "sds-training-06",
+      "system": "sds",
+      "point": [
+        "-1/9",
+        "23/5",
+        "-1/17",
+        "10/13"
+      ]
+    },
+    {
+      "id": "sds-training-07",
+      "system": "sds",
+      "point": [
+        "0",
+        "24/5",
+        "1/17",
+        "-6/13"
+      ]
+    },
+    {
+      "id": "sds-training-08",
+      "system": "sds",
+      "point": [
+        "1/9",
+        "5",
+        "3/17",
+        "1/13"
+      ]
+    },
+    {
+      "id": "sds-training-09",
+      "system": "sds",
+      "point": [
+        "2/9",
+        "26/5",
+        "5/17",
+        "8/13"
+      ]
+    },
+    {
+      "id": "sds-training-10",
+      "system": "sds",
+      "point": [
+        "1/3",
+        "27/5",
+        "7/17",
+        "-8/13"
+      ]
+    },
+    {
+      "id": "sds-training-11",
+      "system": "sds",
+      "point": [
+        "4/9",
+        "28/5",
+        "9/17",
+        "-1/13"
+      ]
+    },
+    {
+      "id": "dust-training-00",
+      "system": "dust",
+      "point": [
+        "17/29",
+        "-5/11",
+        "-10/17",
+        "-13/19"
+      ]
+    },
+    {
+      "id": "dust-training-01",
+      "system": "dust",
+      "point": [
+        "19/29",
+        "-4/11",
+        "-3/17",
+        "-2/19"
+      ]
+    },
+    {
+      "id": "dust-training-02",
+      "system": "dust",
+      "point": [
+        "21/29",
+        "-3/11",
+        "4/17",
+        "9/19"
+      ]
+    },
+    {
+      "id": "dust-training-03",
+      "system": "dust",
+      "point": [
+        "23/29",
+        "-2/11",
+        "11/17",
+        "-11/19"
+      ]
+    },
+    {
+      "id": "dust-training-04",
+      "system": "dust",
+      "point": [
+        "25/29",
+        "-1/11",
+        "-5/17",
+        "0"
+      ]
+    },
+    {
+      "id": "dust-training-05",
+      "system": "dust",
+      "point": [
+        "27/29",
+        "0",
+        "2/17",
+        "11/19"
+      ]
+    },
+    {
+      "id": "dust-training-06",
+      "system": "dust",
+      "point": [
+        "1",
+        "1/11",
+        "9/17",
+        "-9/19"
+      ]
+    },
+    {
+      "id": "dust-training-07",
+      "system": "dust",
+      "point": [
+        "31/29",
+        "2/11",
+        "-7/17",
+        "2/19"
+      ]
+    },
+    {
+      "id": "dust-training-08",
+      "system": "dust",
+      "point": [
+        "33/29",
+        "3/11",
+        "0",
+        "13/19"
+      ]
+    },
+    {
+      "id": "dust-training-09",
+      "system": "dust",
+      "point": [
+        "35/29",
+        "4/11",
+        "7/17",
+        "-7/19"
+      ]
+    },
+    {
+      "id": "dust-training-10",
+      "system": "dust",
+      "point": [
+        "37/29",
+        "5/11",
+        "-9/17",
+        "4/19"
+      ]
+    },
+    {
+      "id": "dust-training-11",
+      "system": "dust",
+      "point": [
+        "39/29",
+        "6/11",
+        "-2/17",
+        "15/19"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-30",
+      "system": "sds",
+      "point": [
+        "23/9",
+        "47/5",
+        "47/17",
+        "-6/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-31",
+      "system": "sds",
+      "point": [
+        "8/3",
+        "48/5",
+        "49/17",
+        "1/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-32",
+      "system": "sds",
+      "point": [
+        "25/9",
+        "49/5",
+        "3",
+        "8/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-33",
+      "system": "sds",
+      "point": [
+        "26/9",
+        "10",
+        "53/17",
+        "-8/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-34",
+      "system": "sds",
+      "point": [
+        "3",
+        "51/5",
+        "55/17",
+        "-1/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-35",
+      "system": "sds",
+      "point": [
+        "28/9",
+        "52/5",
+        "57/17",
+        "6/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-36",
+      "system": "sds",
+      "point": [
+        "29/9",
+        "53/5",
+        "59/17",
+        "1"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-37",
+      "system": "sds",
+      "point": [
+        "10/3",
+        "54/5",
+        "61/17",
+        "-3/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-38",
+      "system": "sds",
+      "point": [
+        "31/9",
+        "11",
+        "63/17",
+        "4/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-39",
+      "system": "sds",
+      "point": [
+        "32/9",
+        "56/5",
+        "65/17",
+        "11/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-40",
+      "system": "sds",
+      "point": [
+        "11/3",
+        "57/5",
+        "67/17",
+        "-5/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-new-41",
+      "system": "sds",
+      "point": [
+        "34/9",
+        "58/5",
+        "69/17",
+        "2/13"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-30",
+      "system": "dust",
+      "point": [
+        "77/29",
+        "25/11",
+        "-7/17",
+        "7/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-31",
+      "system": "dust",
+      "point": [
+        "79/29",
+        "26/11",
+        "0",
+        "-13/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-32",
+      "system": "dust",
+      "point": [
+        "81/29",
+        "27/11",
+        "7/17",
+        "-2/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-33",
+      "system": "dust",
+      "point": [
+        "83/29",
+        "28/11",
+        "-9/17",
+        "9/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-34",
+      "system": "dust",
+      "point": [
+        "85/29",
+        "29/11",
+        "-2/17",
+        "-11/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-35",
+      "system": "dust",
+      "point": [
+        "3",
+        "30/11",
+        "5/17",
+        "0"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-36",
+      "system": "dust",
+      "point": [
+        "89/29",
+        "31/11",
+        "12/17",
+        "11/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-37",
+      "system": "dust",
+      "point": [
+        "91/29",
+        "32/11",
+        "-4/17",
+        "-9/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-38",
+      "system": "dust",
+      "point": [
+        "93/29",
+        "3",
+        "3/17",
+        "2/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-39",
+      "system": "dust",
+      "point": [
+        "95/29",
+        "34/11",
+        "10/17",
+        "13/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-40",
+      "system": "dust",
+      "point": [
+        "97/29",
+        "35/11",
+        "-6/17",
+        "-7/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-new-41",
+      "system": "dust",
+      "point": [
+        "99/29",
+        "36/11",
+        "1/17",
+        "4/19"
+      ]
+    }
+  ],
+  "charged_dev": [
+    {
+      "id": "rnds-charged_dev-00",
+      "system": "rnds",
+      "point": [
+        "0",
+        "3",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "rnds-charged_dev-01",
+      "system": "rnds",
+      "point": [
+        "1/5",
+        "4",
+        "1/5",
+        "-1/3"
+      ]
+    },
+    {
+      "id": "rnds-charged_dev-02",
+      "system": "rnds",
+      "point": [
+        "-1/4",
+        "5",
+        "-1/4",
+        "2/7"
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "sds-holdout-00",
+      "system": "sds",
+      "point": [
+        "5/9",
+        "29/5",
+        "11/17",
+        "6/13"
+      ]
+    },
+    {
+      "id": "sds-holdout-01",
+      "system": "sds",
+      "point": [
+        "2/3",
+        "6",
+        "13/17",
+        "1"
+      ]
+    },
+    {
+      "id": "sds-holdout-02",
+      "system": "sds",
+      "point": [
+        "7/9",
+        "31/5",
+        "15/17",
+        "-3/13"
+      ]
+    },
+    {
+      "id": "sds-holdout-03",
+      "system": "sds",
+      "point": [
+        "8/9",
+        "32/5",
+        "1",
+        "4/13"
+      ]
+    },
+    {
+      "id": "dust-holdout-00",
+      "system": "dust",
+      "point": [
+        "41/64",
+        "19/11",
+        "-3/17",
+        "3/19"
+      ]
+    },
+    {
+      "id": "dust-holdout-01",
+      "system": "dust",
+      "point": [
+        "51/64",
+        "20/11",
+        "4/17",
+        "14/19"
+      ]
+    },
+    {
+      "id": "dust-holdout-02",
+      "system": "dust",
+      "point": [
+        "61/64",
+        "21/11",
+        "11/17",
+        "-6/19"
+      ]
+    },
+    {
+      "id": "dust-holdout-03",
+      "system": "dust",
+      "point": [
+        "71/64",
+        "2",
+        "-5/17",
+        "5/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-00",
+      "system": "radiation",
+      "point": [
+        "47/64",
+        "35/11",
+        "-6/17",
+        "-7/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-01",
+      "system": "radiation",
+      "point": [
+        "49/64",
+        "36/11",
+        "1/17",
+        "4/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-02",
+      "system": "radiation",
+      "point": [
+        "51/64",
+        "37/11",
+        "8/17",
+        "15/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-03",
+      "system": "radiation",
+      "point": [
+        "53/64",
+        "38/11",
+        "-8/17",
+        "-5/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-04",
+      "system": "radiation",
+      "point": [
+        "55/64",
+        "39/11",
+        "-1/17",
+        "6/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-05",
+      "system": "radiation",
+      "point": [
+        "57/64",
+        "40/11",
+        "6/17",
+        "17/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-06",
+      "system": "radiation",
+      "point": [
+        "59/64",
+        "41/11",
+        "-10/17",
+        "-3/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-07",
+      "system": "radiation",
+      "point": [
+        "61/64",
+        "42/11",
+        "-3/17",
+        "8/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-08",
+      "system": "radiation",
+      "point": [
+        "63/64",
+        "43/11",
+        "4/17",
+        "-12/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-09",
+      "system": "radiation",
+      "point": [
+        "65/64",
+        "4",
+        "11/17",
+        "-1/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-10",
+      "system": "radiation",
+      "point": [
+        "67/64",
+        "45/11",
+        "-5/17",
+        "10/19"
+      ]
+    },
+    {
+      "id": "radiation-holdout-11",
+      "system": "radiation",
+      "point": [
+        "69/64",
+        "46/11",
+        "2/17",
+        "-10/19"
+      ]
+    },
+    {
+      "id": "sds-phase5-external-50",
+      "system": "sds",
+      "point": [
+        "43/9",
+        "67/5",
+        "87/17",
+        "-4/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-external-51",
+      "system": "sds",
+      "point": [
+        "44/9",
+        "68/5",
+        "89/17",
+        "3/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-external-52",
+      "system": "sds",
+      "point": [
+        "5",
+        "69/5",
+        "91/17",
+        "10/13"
+      ]
+    },
+    {
+      "id": "sds-phase5-external-53",
+      "system": "sds",
+      "point": [
+        "46/9",
+        "14",
+        "93/17",
+        "-6/13"
+      ]
+    },
+    {
+      "id": "dust-phase5-external-50",
+      "system": "dust",
+      "point": [
+        "117/29",
+        "45/11",
+        "-5/17",
+        "10/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-external-51",
+      "system": "dust",
+      "point": [
+        "119/29",
+        "46/11",
+        "2/17",
+        "-10/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-external-52",
+      "system": "dust",
+      "point": [
+        "121/29",
+        "47/11",
+        "9/17",
+        "1/19"
+      ]
+    },
+    {
+      "id": "dust-phase5-external-53",
+      "system": "dust",
+      "point": [
+        "123/29",
+        "48/11",
+        "-7/17",
+        "12/19"
+      ]
+    },
+    {
+      "id": "rnds-holdout-00",
+      "system": "rnds",
+      "point": [
+        "2/9",
+        "7/2",
+        "1/3",
+        "-1/4"
+      ]
+    },
+    {
+      "id": "rnds-holdout-01",
+      "system": "rnds",
+      "point": [
+        "-2/5",
+        "9/2",
+        "-2/7",
+        "1/5"
+      ]
+    },
+    {
+      "id": "rnds-holdout-02",
+      "system": "rnds",
+      "point": [
+        "1/7",
+        "11/2",
+        "3/10",
+        "-1/8"
+      ]
+    }
+  ],
+  "mk_dev": [
+    {
+      "id": "mk-development-00",
+      "system": "mk",
+      "group": "development",
+      "params": {
+        "beta": "1/4",
+        "gamma": "1/2",
+        "k": "0"
+      },
+      "point": [
+        "0",
+        "3",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "mk-development-01",
+      "system": "mk",
+      "group": "development",
+      "params": {
+        "beta": "1/4",
+        "gamma": "1/2",
+        "k": "0"
+      },
+      "point": [
+        "1/5",
+        "4",
+        "1/5",
+        "-1/3"
+      ]
+    },
+    {
+      "id": "mk-development-02",
+      "system": "mk",
+      "group": "development",
+      "params": {
+        "beta": "1/4",
+        "gamma": "1/2",
+        "k": "0"
+      },
+      "point": [
+        "-1/4",
+        "5",
+        "-1/4",
+        "2/7"
+      ]
+    }
+  ],
+  "mk_holdout": [
+    {
+      "id": "mk-same_constants-00",
+      "system": "mk",
+      "group": "same_constants",
+      "params": {
+        "beta": "1/4",
+        "gamma": "1/2",
+        "k": "0"
+      },
+      "point": [
+        "2/9",
+        "7/2",
+        "1/3",
+        "-1/4"
+      ]
+    },
+    {
+      "id": "mk-same_constants-01",
+      "system": "mk",
+      "group": "same_constants",
+      "params": {
+        "beta": "1/4",
+        "gamma": "1/2",
+        "k": "0"
+      },
+      "point": [
+        "-2/5",
+        "9/2",
+        "-2/7",
+        "1/5"
+      ]
+    },
+    {
+      "id": "mk-same_constants-02",
+      "system": "mk",
+      "group": "same_constants",
+      "params": {
+        "beta": "1/4",
+        "gamma": "1/2",
+        "k": "0"
+      },
+      "point": [
+        "1/7",
+        "11/2",
+        "3/10",
+        "-1/8"
+      ]
+    },
+    {
+      "id": "mk-different_constants-00",
+      "system": "mk",
+      "group": "different_constants",
+      "params": {
+        "beta": "1/3",
+        "gamma": "1/4",
+        "k": "1/100"
+      },
+      "point": [
+        "1/8",
+        "13/4",
+        "1/4",
+        "-2/9"
+      ]
+    },
+    {
+      "id": "mk-different_constants-01",
+      "system": "mk",
+      "group": "different_constants",
+      "params": {
+        "beta": "1/3",
+        "gamma": "1/4",
+        "k": "1/100"
+      },
+      "point": [
+        "1/7",
+        "17/4",
+        "-1/3",
+        "1/5"
+      ]
+    },
+    {
+      "id": "mk-different_constants-02",
+      "system": "mk",
+      "group": "different_constants",
+      "params": {
+        "beta": "1/3",
+        "gamma": "1/4",
+        "k": "1/100"
+      },
+      "point": [
+        "-1/6",
+        "21/4",
+        "2/7",
+        "1/3"
+      ]
+    }
+  ]
+}
